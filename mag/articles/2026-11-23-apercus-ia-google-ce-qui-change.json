@@ -1,0 +1,49 @@
+{
+  "slug": "apercus-ia-google-ce-qui-change",
+  "date": "2026-11-23",
+  "rubrique": "ia",
+  "titre": "Aperçus IA de Google : ce qui change quand vos clients vous cherchent",
+  "titre_seo": "Aperçus IA et Mode IA de Google : ce qui change pour une petite entreprise",
+  "description": "Depuis juillet 2026, Google affiche en France des réponses rédigées par l'IA en haut de ses résultats. Ce que cela change pour un artisan ou un commerce, et comment vérifier où vous en êtes.",
+  "chapeau": "Depuis cet été, Google ne se contente plus d'afficher des liens. Sur certaines recherches, il rédige d'abord une réponse, puis cite les pages qui l'ont nourrie. Voici ce que cela change pour une petite entreprise.",
+  "corps": [
+    {"p": "Le 22 juillet 2026, Google a lancé en France deux fonctionnalités déjà présentes dans de nombreux pays : les Aperçus IA et le Mode IA. Elles sont arrivées sur mobile, sur ordinateur et dans l'application Google."},
+    {"p": "Pour vos clients, la page de résultats a changé de visage. Pour vous, la question est simple : quand quelqu'un cherche ce que vous vendez, qui est cité dans la réponse ?"},
+    {"h2": "Deux nouveautés à connaître"},
+    {"p": "Les Aperçus IA s'affichent en haut des résultats. Google les décrit comme « une vue d'ensemble, accompagnée de liens pour approfondir ». Ils n'apparaissent pas à chaque recherche : seulement quand Google estime qu'une réponse rédigée est utile."},
+    {"p": "Le Mode IA va plus loin. C'est un onglet à part, à côté d'Images ou d'Actualités. On y pose une question complète, par écrit, à la voix ou avec une photo, et la conversation peut continuer. Lui aussi propose des liens vers les sites."},
+    {"h2": "Ce que cela change pour vous"},
+    {"p": "Avant, un client comparait dix liens. Aujourd'hui, il lit souvent d'abord un paragraphe. Les liens restent là, en dessous ou à côté. Mais le regard s'arrête d'abord sur le résumé et sur les quelques sites qu'il cite."},
+    {"p": "Prenons une fleuriste de Montauban. Une cliente tape « composition de deuil livrée le dimanche à Montauban ». Si un aperçu s'affiche, il reprend les informations trouvées sur quelques pages. Si le site de la fleuriste ne dit nulle part qu'elle livre le dimanche, il y a peu de chances qu'il serve de source."},
+    {"h2": "Les pages précises ont l'avantage"},
+    {"p": "Une réponse rédigée a besoin de faits : un service, une ville, un délai, un prix. Une page qui les donne clairement est plus facile à reprendre qu'une page de présentation générale."},
+    {"liste": [
+      "Une page par service important, avec un titre clair.",
+      "Votre zone d'intervention écrite en toutes lettres, ville par ville.",
+      "Vos horaires, vos délais et, si possible, une fourchette de prix.",
+      "Les questions que vos clients vous posent au téléphone, avec leurs réponses."
+    ]},
+    {"p": "Ce travail n'a rien de nouveau. C'est le socle du référencement depuis toujours. Les réponses de l'IA le rendent simplement plus visible : un site flou n'est pas cité, un site précis peut l'être."},
+    {"h2": "Un réglage à ne pas toucher par erreur"},
+    {"p": "Si votre site est suivi dans la Search Console, sachez que Google y a ajouté un contrôle. Il permet de choisir si le site peut apparaître dans ces fonctionnalités d'IA. Google précise que ce choix n'influence pas le classement dans les résultats classiques. Pour une entreprise locale qui veut être vue, mieux vaut en général laisser son site éligible."},
+    {"h2": "Ce que personne ne peut promettre"},
+    {"p": "Les aperçus changent d'une recherche à l'autre et d'un jour à l'autre. Personne ne peut garantir qu'un site y sera cité. On peut en revanche vérifier régulièrement ce qui s'affiche, et améliorer les pages qui devraient servir de source."}
+  ],
+  "conseil": {
+    "titre": "Regardez ce que Google répond à vos clients",
+    "texte": "Un quart d'heure, votre téléphone et un carnet suffisent :",
+    "etapes": [
+      "Tapez dans Google trois questions que vos clients vous posent souvent, avec votre ville.",
+      "Notez si un Aperçu IA s'affiche, et quels sites il cite en lien.",
+      "Ouvrez la page de votre site qui devrait répondre : vérifiez qu'elle donne la réponse en une ou deux phrases claires.",
+      "Refaites le même test dans un mois, avec les mêmes questions."
+    ]
+  },
+  "mot": {"terme": "Aperçu IA", "definition": "Un résumé rédigé par l'intelligence artificielle de Google, affiché en haut de certains résultats de recherche, avec des liens vers les pages utilisées. En anglais : « AI Overview »."},
+  "enbref": [
+    "Depuis le 22 juillet 2026, Google affiche en France des Aperçus IA et propose un onglet Mode IA.",
+    "Ces réponses citent quelques sites : les pages précises sont plus faciles à reprendre.",
+    "Testez vous-même les questions de vos clients, et refaites le test chaque mois."
+  ],
+  "annonce": {"titre": "Êtes-vous cité dans les réponses de l'IA ?", "texte": "Maliboo pose les questions de vos clients à Google et aux assistants IA, et vous montre qui est cité. Puis nous vous aidons à rendre vos pages plus claires.", "lien": "https://www.maliboo-referencement.fr/agence-geo-referencement-ia/", "bouton": "En savoir plus"}
+}
