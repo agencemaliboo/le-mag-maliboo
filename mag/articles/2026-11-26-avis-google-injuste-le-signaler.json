@@ -1,0 +1,49 @@
+{
+  "slug": "avis-google-injuste-comment-le-signaler",
+  "date": "2026-11-26",
+  "rubrique": "avis",
+  "titre": "Un avis Google injuste sur votre fiche : comment le signaler, et quand c'est inutile",
+  "titre_seo": "Avis Google injuste ou faux : comment le signaler et faire appel",
+  "description": "Quels avis Google peut retirer, comment les signaler depuis votre fiche, suivre la demande et faire appel, et que faire face à une vague d'avis suivie d'une demande d'argent.",
+  "chapeau": "Un avis d'une étoile, signé d'un inconnu, qui parle d'un autre commerce. Ce genre d'avis peut être retiré. Un avis simplement sévère, non. Voici comment faire la différence, et la marche à suivre.",
+  "corps": [
+    {"p": "Un lundi matin, une fleuriste de Rennes découvre un avis d'une étoile. L'auteur se plaint d'une livraison de pizza en retard. Elle ne livre pas de pizzas. Son premier réflexe : répondre sèchement. Le bon réflexe : signaler l'avis à Google, puis répondre calmement."},
+    {"h2": "Ce que Google retire, et ce qu'il garde"},
+    {"p": "Google le dit clairement dans son aide : vous pouvez signaler n'importe quel avis, mais seuls ceux qui enfreignent ses règles peuvent être supprimés. Il demande aussi de ne pas signaler un avis simplement parce que vous n'êtes pas d'accord avec lui. Un client mécontent qui raconte poliment une mauvaise expérience a le droit de le faire."},
+    {"p": "Les règles de Google visent en revanche, entre autres :"},
+    {"liste": [
+      "Les avis hors sujet, qui ne racontent pas une expérience dans votre établissement.",
+      "Les conflits d'intérêts, par exemple un concurrent ou un proche qui note votre commerce.",
+      "Les faux avis et les avis payés, ou publiés depuis plusieurs comptes par une même personne.",
+      "Les insultes, le harcèlement, les propos haineux ou grossiers.",
+      "Les informations personnelles publiées sans accord, comme le nom complet d'un de vos salariés."
+    ]},
+    {"h2": "Signaler depuis votre fiche"},
+    {"p": "Ouvrez votre fiche Google, puis la liste de vos avis. À côté de l'avis concerné, choisissez l'option de signalement, indiquez le motif le plus précis possible, puis envoyez. Vous pouvez aussi passer par l'outil de gestion des avis de Google, qui permet de signaler un avis et de suivre vos demandes."},
+    {"p": "Google indique que l'examen prend généralement plusieurs jours. Inutile de signaler dix fois le même avis : choisissez le bon motif une fois, puis patientez."},
+    {"h2": "Suivre la demande et faire appel"},
+    {"p": "Dans l'outil de gestion des avis, chaque signalement affiche un statut : en attente de décision, ou examiné. Si Google estime que l'avis respecte ses règles, vous pouvez déposer un appel, une seule fois. Le résultat de l'appel arrive ensuite par e-mail."},
+    {"p": "Pour cet appel, soyez factuel : aucune commande à ce nom, un produit que vous ne vendez pas, une date où vous étiez fermé. Un argument précis vaut mieux qu'un long plaidoyer."},
+    {"h2": "Une vague d'avis, puis une demande d'argent"},
+    {"p": "Google décrit une escroquerie précise : plusieurs avis d'une ou deux étoiles arrivent d'un coup, puis quelqu'un vous propose de les faire disparaître contre de l'argent. Ne répondez pas, ne payez rien. Faites des captures d'écran des messages, notez les liens des avis et les dates, puis utilisez le formulaire que Google consacre à ce type d'extorsion."},
+    {"h2": "Répondre quand même"},
+    {"p": "Un signalement ne garantit rien, et l'avis reste visible pendant l'examen. Répondez donc, en deux phrases, sans accuser personne : « Nous ne trouvons aucune commande correspondant à votre message. Appelez-nous, nous verrons ensemble ce qui s'est passé. » Vos futurs clients liront surtout votre calme."}
+  ],
+  "conseil": {
+    "titre": "À faire dès qu'un avis douteux apparaît",
+    "texte": "Cinq minutes suffisent, le jour même :",
+    "etapes": [
+      "Faites une capture d'écran de l'avis, avec la date.",
+      "Vérifiez vos registres : commande, rendez-vous, facture à ce nom.",
+      "Signalez l'avis depuis votre fiche Google, avec le motif le plus précis.",
+      "Publiez une réponse courte et polie, puis suivez le statut dans l'outil de gestion des avis."
+    ]
+  },
+  "mot": {"terme": "Conflit d'intérêts", "definition": "Pour Google, un avis rédigé par quelqu'un qui a un intérêt dans la note : un concurrent, un membre de la famille, un salarié. Ce type d'avis est interdit, qu'il soit positif ou négatif."},
+  "enbref": [
+    "Seuls les avis contraires aux règles de Google peuvent être retirés.",
+    "Signalez une fois, avec le bon motif, puis suivez le statut.",
+    "Un seul appel possible : préparez des faits précis."
+  ],
+  "annonce": {"titre": "Vos avis, suivis de près", "texte": "Maliboo surveille, répond et anime votre fiche Google chaque mois, avis douteux compris.", "lien": "https://www.maliboo-referencement.fr/referencement-local-google-business-profile/", "bouton": "Voir l'offre"}
+}
