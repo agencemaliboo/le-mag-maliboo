@@ -1,0 +1,49 @@
+{
+  "slug": "categorie-fiche-google-bien-la-choisir",
+  "date": "2026-11-30",
+  "rubrique": "google",
+  "titre": "La catégorie de votre fiche Google : le réglage que l'on oublie",
+  "titre_seo": "Catégorie principale Google : comment bien la choisir",
+  "description": "Votre fiche Google affiche une catégorie principale. Elle pèse sur les recherches où vous apparaissez. Comment la choisir, combien en ajouter, et les erreurs à éviter.",
+  "chapeau": "Sous le nom de votre entreprise, Google affiche un petit mot : « Plombier », « Boulangerie », « Avocat ». C'est la catégorie principale. On la choisit une fois, à la création de la fiche, puis on l'oublie. Pourtant, elle compte.",
+  "corps": [
+    {"p": "Prenez une fleuriste de Chambéry. À la création de sa fiche, elle a choisi « Magasin de cadeaux », parce qu'elle vend aussi des bougies et des cartes. Le jour où quelqu'un cherche « fleuriste » près de chez elle, Google a un indice de moins pour comprendre qu'elle est fleuriste."},
+    {"h2": "Ce que Google en dit"},
+    {"p": "L'aide officielle de Google est claire : les catégories que vous sélectionnez ont un effet sur votre classement local. Elles disent aussi au client, en un mot, ce que fait votre entreprise."},
+    {"p": "Elles débloquent parfois des fonctions. Selon Google, un restaurant peut ajouter des liens vers son menu, ses réservations ou la commande en ligne. Un salon de beauté peut afficher un bouton de réservation et sa liste de prestations. Avec une mauvaise catégorie, ces options peuvent ne pas apparaître."},
+    {"h2": "Ce que votre entreprise est, pas ce qu'elle vend"},
+    {"p": "La règle tient en une phrase, tirée des consignes de Google : demandez-vous ce que votre établissement est, plutôt que ce qu'il offre. Une boulangerie qui vend du café reste une boulangerie. Un garage qui fait la climatisation reste un garage."},
+    {"p": "Google demande aussi d'être précis. Il cite l'exemple « Salon de manucure » plutôt que « Salon ». Tapez quelques mots, puis parcourez la liste proposée : la catégorie exacte existe souvent, et elle est plus parlante que la générale."},
+    {"p": "Si votre métier n'y figure vraiment pas, choisissez une catégorie plus générale. Vous ne pouvez pas en créer une."},
+    {"h2": "Les catégories supplémentaires, avec modération"},
+    {"p": "Vous pouvez ajouter des catégories secondaires pour un service à part. Un plombier de Nantes qui installe aussi des pompes à chaleur peut le signaler ainsi."},
+    {"p": "Mais Google le dit noir sur blanc : sélectionnez le moins de catégories possible. N'en ajoutez pas une par produit ou par service. N'utilisez pas les catégories comme des mots clés. Vos prestations ont leur propre rubrique dans la fiche, et votre description sert à les expliquer."},
+    {"h2": "Les erreurs fréquentes"},
+    {"liste": [
+      "Choisir la catégorie d'un voisin ou d'un partenaire. Le coiffeur qui accueille une esthéticienne dans son salon ne prend pas sa catégorie.",
+      "Garder une catégorie trop vague, comme « Entreprise de construction » pour un couvreur.",
+      "Empiler les catégories pour « ratisser large ». La fiche devient floue, pour Google comme pour le client.",
+      "Ne jamais revenir dessus. Votre activité a peut-être évolué depuis la création de la fiche."
+    ]},
+    {"h2": "Avant de modifier"},
+    {"p": "Un point à connaître : Google prévient qu'un ajout ou un changement de catégorie peut entraîner une nouvelle demande de validation de la fiche. Ce n'est pas systématique, mais mieux vaut le savoir. Choisissez un moment calme, pas la veille d'un rush."},
+    {"p": "Ensuite, regardez comment vos concurrents directs se présentent. Cherchez votre métier et votre ville sur Google Maps, et notez la catégorie affichée sous les premiers noms. Ce n'est pas une règle, mais c'est un bon repère."}
+  ],
+  "conseil": {
+    "titre": "Vérifiez votre catégorie en cinq minutes",
+    "texte": "Ouvrez votre fiche d'établissement Google et faites ce contrôle :",
+    "etapes": [
+      "Cherchez le nom de votre entreprise sur Google et lisez le mot affiché sous le nom : c'est votre catégorie principale.",
+      "Demandez-vous s'il décrit ce que votre entreprise est. Sinon, ouvrez « Modifier la fiche », puis « Catégorie d'établissement ».",
+      "Tapez votre métier et choisissez dans la liste la catégorie la plus précise.",
+      "Relisez vos catégories supplémentaires et retirez celles qui décrivent un produit plutôt qu'une activité."
+    ]
+  },
+  "mot": {"terme": "Catégorie principale", "definition": "Le type d'établissement que vous choisissez pour votre fiche Google, comme « Plombier » ou « Pizzeria ». Elle s'affiche sous votre nom et aide Google à savoir pour quelles recherches vous montrer."},
+  "enbref": [
+    "La catégorie principale pèse sur les recherches où votre fiche apparaît.",
+    "Choisissez ce que votre entreprise est, au plus précis, pas ce qu'elle vend.",
+    "Peu de catégories supplémentaires, et une possible revalidation après un changement."
+  ],
+  "annonce": {"titre": "Une fiche Google bien réglée", "texte": "Maliboo vérifie et optimise votre fiche Google : catégories, services, description, photos et avis.", "lien": "https://www.maliboo-referencement.fr/referencement-local-google-business-profile/", "bouton": "Voir l'offre"}
+}
