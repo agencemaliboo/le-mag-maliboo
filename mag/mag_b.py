@@ -443,6 +443,11 @@ def construire():
                "date_fr": B.date_fr(d["date"]), "minutes": P.minutes(d), "url": f"{DOM}/{d['url']}",
                "image": f"{DOM}/{d['slug']}/illustration.svg", "conseil": d["conseil"]["titre"]},
               open(os.path.join(OUT, "dernier.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # liste des articles récents pour l'encart « Mag Maliboo » des rapports clients
+    json.dump([{"slug": a["slug"], "titre": a["titre"], "chapeau": a["chapeau"], "code": a["rubrique"], "rubrique": RUB[a["rubrique"]],
+                "date": a["date"], "date_fr": B.date_fr(a["date"]), "minutes": P.minutes(a), "url": f"{DOM}/{a['url']}",
+                "image": f"{DOM}/{a['slug']}/illustration.svg", "conseil": a["conseil"]["titre"]} for a in arts[:20]],
+              open(os.path.join(OUT, "articles.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return tailles
 
 
