@@ -1,0 +1,51 @@
+{
+  "slug": "avis-negatif-google-comment-repondre",
+  "date": "2026-12-03",
+  "rubrique": "avis",
+  "titre": "Un avis négatif sur votre fiche Google : comment y répondre sans perdre de clients",
+  "titre_seo": "Répondre à un avis négatif Google : méthode et exemple de réponse",
+  "description": "Comment répondre à un avis négatif sur votre fiche Google : attendre le bon moment, reconnaître, expliquer, proposer une solution. Avec un exemple de réponse et les erreurs à éviter.",
+  "chapeau": "Un avis de deux étoiles, sincère mais sévère, ne sera pas retiré. Votre réponse, elle, sera lue par tous ceux qui hésitent à venir chez vous. Voici une méthode simple pour qu'elle joue en votre faveur.",
+  "corps": [
+    {"p": "Un samedi soir, le patron d'une crêperie de Vannes lit un avis de deux étoiles : « Attente beaucoup trop longue, serveuse débordée. » Il était en salle. Il sait que deux serveurs manquaient ce soir-là. Il a envie de tout expliquer, en détail. Il a raison de vouloir répondre. Il aurait tort de le faire tout de suite."},
+    {"h2": "Votre réponse s'adresse surtout aux prochains clients"},
+    {"p": "Le client mécontent lira votre message : Google indique dans son aide qu'il reçoit une notification quand vous répondez à son avis. Mais il ne sera pas le seul. Votre réponse s'affiche sous l'avis, au nom de votre établissement, et reste visible par tous ceux qui consultent votre fiche."},
+    {"p": "Ceux-là ne savent rien de votre soirée. Ils jugent une seule chose : la façon dont vous traitez un client qui n'est pas content. Une réponse calme les rassure. Une réponse agacée les fait fuir, même si vous avez raison sur le fond."},
+    {"h2": "La méthode en quatre temps"},
+    {"liste": [
+      "Remercier, sans ironie : « Merci d'avoir pris le temps de nous écrire. »",
+      "Reconnaître ce qui est vrai : l'attente, l'erreur, le retard. Inutile de tout accepter, mais ne niez pas un fait.",
+      "Expliquer en une phrase, sans vous justifier longuement ni accuser un salarié.",
+      "Proposer une suite concrète : un numéro, une adresse e-mail, une invitation à revenir."
+    ]},
+    {"p": "Pour la crêperie, cela donne : « Merci pour votre retour. Vous avez raison, l'attente était trop longue samedi soir, nous étions en effectif réduit. Ce n'est pas le service que nous voulons offrir. Appelez-nous au restaurant, nous serons heureux de vous recevoir dans de meilleures conditions. » Quatre phrases. Pas de nom, pas de reproche, une porte ouverte."},
+    {"h2": "Les erreurs qui coûtent cher"},
+    {"liste": [
+      "Répondre à chaud, le soir même. Attendez quelques heures, relisez-vous le lendemain.",
+      "Mettre en doute la parole du client : « Cela m'étonnerait beaucoup. »",
+      "Donner des détails privés : le nom du client, ce qu'il a commandé, ses rendez-vous.",
+      "Copier la même réponse sous tous les avis. Les lecteurs le voient tout de suite."
+    ]},
+    {"h2": "Et après la réponse ?"},
+    {"p": "Rien n'est figé. Vous pouvez modifier ou supprimer votre réponse depuis votre fiche. Google précise aussi qu'une réponse passe par un examen, en général d'une dizaine de minutes, parfois beaucoup plus long. Si elle n'apparaît pas tout de suite, ne la publiez pas une deuxième fois."},
+    {"p": "Le client, lui, peut modifier son avis après avoir lu votre réponse. Ce n'est jamais garanti. Mais un client rappelé et bien reçu change parfois d'avis, et parfois de note. Le vrai travail se fait donc souvent hors de Google : au téléphone, au comptoir, lors de la visite suivante."},
+    {"p": "Enfin, si l'avis est faux, insultant ou ne vous concerne pas, la démarche est différente : signalez-le d'abord à Google, puis répondez sobrement. Un avis simplement sévère, lui, mérite une vraie réponse."}
+  ],
+  "conseil": {
+    "titre": "Votre prochaine réponse, en dix minutes",
+    "texte": "Ouvrez la liste de vos avis Google et choisissez le dernier avis négatif resté sans réponse :",
+    "etapes": [
+      "Notez en une ligne ce que le client reproche vraiment.",
+      "Écrivez quatre phrases : merci, ce qui est vrai, une explication courte, une solution.",
+      "Relisez à voix haute en vous mettant à la place d'un futur client, puis publiez.",
+      "Si le client laisse un moyen de le joindre ou figure dans vos registres, appelez-le dans la semaine."
+    ]
+  },
+  "mot": {"terme": "Réponse du propriétaire", "definition": "Le message que l'établissement publie sous un avis Google. Il s'affiche au nom de l'établissement, sans le nom de la personne qui l'écrit, et reste visible par tous les visiteurs de la fiche."},
+  "enbref": [
+    "Votre réponse est lue par le client, mais surtout par vos futurs clients.",
+    "Remerciez, reconnaissez, expliquez en une phrase, proposez une solution.",
+    "Le client peut modifier son avis après votre réponse : rien n'est garanti, mais rien n'est figé."
+  ],
+  "annonce": {"titre": "Des réponses soignées, chaque semaine", "texte": "Maliboo suit votre fiche Google et vous aide à répondre à chaque avis, positif ou négatif, avec le bon ton.", "lien": "https://www.maliboo-referencement.fr/referencement-local-google-business-profile/", "bouton": "Voir l'offre"}
+}
