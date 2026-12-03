@@ -14,6 +14,11 @@ Construire le site : `cd mag && python3 mag_b.py prod` (réécrit `docs/`). Aper
 
 1. Lire les titres et rubriques des articles existants dans `mag/articles/` pour ne pas répéter un sujet.
 2. Choisir un sujet utile à un artisan, un commerçant, une profession libérale ou une PME : référencement Google, fiche Google et Google Maps, avis clients, visibilité dans les IA (GEO), Google Ads. Alterner les rubriques. Un article par mois au moins porte sur les avis clients.
+   Priorité demandée par Laurent (décembre 2026) : parler davantage de SEO, de GEO et de SEA. En dehors de l'article mensuel sur les avis, la plupart des articles portent sur l'un de ces trois sujets, à tour de rôle :
+   - SEO : référencement naturel du site internet (pages, contenus, titres, vitesse, Search Console, liens). Rubrique `google`.
+   - GEO : visibilité dans les réponses des IA (ChatGPT, Gemini, Aperçus IA de Google). Rubrique `ia`.
+   - SEA : publicité sur Google (Google Ads, annonces locales, budget, mots clés). Rubrique `pub`.
+   La fiche Google et Google Maps, ainsi que les coulisses, passent au second plan : un article de temps en temps.
 3. Vérifier par une recherche web tout fait daté ou susceptible d'avoir changé (règles de Google, fonctionnalités, lois). Ne rien affirmer qui n'ait été vérifié.
 4. Créer `mag/articles/AAAA-MM-JJ-slug.json` en copiant la structure d'un article existant : `slug`, `date` (date du jour, AAAA-MM-JJ), `rubrique` (`ia`, `avis`, `google`, `pub` ou `coulisses`), `titre`, `titre_seo`, `description`, `chapeau`, `corps` (blocs `p`, `h2`, `liste`), `conseil` (`titre`, `texte`, `etapes` : 3 ou 4 étapes concrètes), `mot` (`terme`, `definition`), `enbref` (3 points), `annonce` (`titre`, `texte`, `lien` vers une page de https://www.maliboo-referencement.fr/, `bouton`).
 5. Construire, vérifier que la nouvelle page existe dans `docs/` et que la une l'affiche, puis valider et pousser sur `main` avec un message de commit court en français.
