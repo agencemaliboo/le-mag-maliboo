@@ -33,10 +33,10 @@
   ],
   "conseil": {
     "titre": "Vérifiez vos titres en dix minutes",
-    "texte": "Tapez dans Google « site: » suivi, sans espace, de l'adresse de votre site (par exemple site:monsite.fr). Vous verrez vos pages telles que Google les présente :",
+    "texte": "Voyez vos pages telles que Google les présente, puis corrigez les plus importantes :",
     "etapes": [
-      "Repérez les titres vides de sens, répétés ou coupés, et notez les trois pages les plus importantes pour vous.",
-      "Pour chacune, écrivez un nouveau titre : service, ville, nom de l'entreprise.",
+      "Tapez dans Google site:monsite.fr, sans espace, avec l'adresse de votre site. Repérez les titres vides de sens, répétés ou coupés.",
+      "Choisissez vos trois pages les plus importantes. Pour chacune, écrivez un nouveau titre : service, ville, nom de l'entreprise.",
       "Modifiez-les dans l'outil de votre site (champ « titre SEO » ou « titre de la page »), ou envoyez-les à la personne qui s'en occupe.",
       "Refaites la même recherche dans un mois pour voir le résultat."
     ]
