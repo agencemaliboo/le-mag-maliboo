@@ -1,0 +1,51 @@
+{
+  "slug": "titre-de-page-google-bien-ecrire",
+  "date": "2026-12-07",
+  "rubrique": "google",
+  "titre": "Le titre de vos pages sur Google : la ligne qui donne envie de cliquer",
+  "titre_seo": "Titre de page Google : comment bien écrire la balise title",
+  "description": "Comment écrire le titre de vos pages pour Google : métier, ville, un titre différent par page. Exemples avant et après, erreurs à éviter et méthode pour vérifier votre site.",
+  "chapeau": "Dans les résultats de Google, une ligne attire l'œil avant toutes les autres : le titre de votre page. Beaucoup de sites y affichent encore « Accueil ». Voici comment en faire un vrai argument.",
+  "corps": [
+    {"p": "Un menuisier d'Angers a fait refaire son site. Les photos sont belles, les textes soignés. Pourtant, sur Google, sa page principale s'appelle « Accueil - Menuiserie Delaunoy ». Celui qui cherche un escalier sur mesure à Angers n'y voit ni son besoin, ni sa ville. Il regarde le résultat d'après."},
+    {"h2": "Une ligne que vous ne voyez jamais sur votre site"},
+    {"p": "Ce titre s'appelle la balise title. Il ne figure pas dans la page elle-même. On le lit dans l'onglet du navigateur et, surtout, dans les résultats de Google : c'est le plus souvent lui qui forme la ligne cliquable."},
+    {"p": "Google conseille d'en donner un à chaque page : descriptif, concis et différent des autres. C'est l'un des réglages les plus simples du référencement naturel. C'est aussi l'un des plus oubliés, car personne ne l'a sous les yeux au quotidien."},
+    {"h2": "La recette : le service, le lieu, le nom"},
+    {"p": "Pour une entreprise locale, une formule simple convient à la plupart des pages : ce que vous faites, où vous le faites, puis votre nom. Pour notre menuisier, cela donne :"},
+    {"liste": [
+      "Page d'accueil : « Menuisier à Angers : escaliers, cuisines, placards | Delaunoy ».",
+      "Page escaliers : « Escalier en bois sur mesure à Angers | Delaunoy ».",
+      "Page contact : « Demander un devis de menuiserie à Angers | Delaunoy »."
+    ]},
+    {"p": "Placez l'essentiel au début. Google ne fixe pas de longueur maximale, mais il coupe les titres trop longs selon la largeur de l'écran. Sur un téléphone, la fin de votre phrase peut donc disparaître. Et employez les mots de vos clients : ils cherchent « fuite d'eau », rarement « solutions hydrauliques »."},
+    {"h2": "Les erreurs les plus courantes"},
+    {"liste": [
+      "Le même titre sur toutes les pages. Google et vos clients ne savent plus laquelle choisir.",
+      "Un titre vide de sens : « Accueil », « Nos services », « Page 2 ».",
+      "La liste de mots clés : « menuisier Angers, menuiserie Angers, menuisier pas cher Angers ». Google y voit un signe possible de spam.",
+      "Une année dépassée : « Tarifs 2024 » n'inspire pas confiance en décembre 2026."
+    ]},
+    {"h2": "Pourquoi Google affiche parfois autre chose"},
+    {"p": "Vous avez écrit un bon titre et Google en montre un différent ? C'est possible. Il puise aussi dans le grand titre visible de la page, dans ses autres textes ou dans les liens qui y mènent. Il le fait notamment quand le titre lui paraît incomplet, répété d'une page à l'autre, ou sans rapport avec le contenu."},
+    {"p": "Le meilleur remède est la cohérence. Le titre pour Google et le grand titre de la page doivent annoncer la même chose, sans être forcément identiques. Après une correction, patientez : Google doit revenir lire la page, ce qui prend de quelques jours à quelques semaines."},
+    {"p": "Un bon titre ne vous placera pas premier à lui seul. Mais il dit clairement à Google de quoi parle la page, et au client qu'il est au bon endroit."}
+  ],
+  "conseil": {
+    "titre": "Vérifiez vos titres en dix minutes",
+    "texte": "Tapez dans Google « site: » suivi, sans espace, de l'adresse de votre site (par exemple site:monsite.fr). Vous verrez vos pages telles que Google les présente :",
+    "etapes": [
+      "Repérez les titres vides de sens, répétés ou coupés, et notez les trois pages les plus importantes pour vous.",
+      "Pour chacune, écrivez un nouveau titre : service, ville, nom de l'entreprise.",
+      "Modifiez-les dans l'outil de votre site (champ « titre SEO » ou « titre de la page »), ou envoyez-les à la personne qui s'en occupe.",
+      "Refaites la même recherche dans un mois pour voir le résultat."
+    ]
+  },
+  "mot": {"terme": "Balise title", "definition": "Le titre donné à une page dans son code. Il s'affiche dans l'onglet du navigateur et sert le plus souvent de ligne cliquable dans les résultats de Google."},
+  "enbref": [
+    "Chaque page de votre site mérite son propre titre, clair et court.",
+    "La formule simple : le service, la ville, le nom de l'entreprise.",
+    "Google peut afficher un autre titre si le vôtre est vide, répété ou trompeur."
+  ],
+  "annonce": {"titre": "Des pages que Google comprend", "texte": "Maliboo travaille les titres, les textes et la structure de votre site pour mieux vous positionner sur Google.", "lien": "https://www.maliboo-referencement.fr/referencement-naturel-google/", "bouton": "Voir l'offre"}
+}
