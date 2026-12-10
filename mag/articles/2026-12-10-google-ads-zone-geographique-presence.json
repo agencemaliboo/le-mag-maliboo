@@ -1,0 +1,51 @@
+{
+  "slug": "google-ads-zone-geographique-presence",
+  "date": "2026-12-10",
+  "rubrique": "pub",
+  "titre": "Google Ads : vos annonces s'affichent-elles vraiment près de chez vous ?",
+  "titre_seo": "Zone géographique Google Ads : le réglage « Présence » expliqué",
+  "description": "Vous ciblez votre ville dans Google Ads, mais vos annonces peuvent toucher des gens qui habitent ailleurs. En cause, un réglage par défaut des options de zone. Explications et marche à suivre.",
+  "chapeau": "Vous avez choisi votre ville et les communes voisines comme zone de diffusion. Vous pensez ne payer que pour des clics locaux. Ce n'est pas forcément le cas : un réglage par défaut élargit la cible bien au-delà de votre secteur.",
+  "corps": [
+    {"p": "Prenons une menuisière installée à Vannes. Elle pose des fenêtres et des portes dans un rayon de trente kilomètres. Dans Google Ads, elle cible donc Vannes et ses environs. Pourtant, une partie de ses clics vient de Paris, de Lyon ou de Nantes."},
+    {"p": "Ces personnes ne sont pas forcément dans l'erreur. Certaines préparent un achat dans une résidence secondaire. D'autres cherchent simplement des informations sur la région. Pour un artisan qui intervient sur place, ces clics coûtent souvent de l'argent sans amener de chantier."},
+    {"h2": "Deux façons de comprendre « ma zone »"},
+    {"p": "Quand vous choisissez une zone géographique, Google Ads propose deux options de ciblage."},
+    {"liste": [
+      "« Présence ou intérêt » : vos annonces touchent les personnes qui se trouvent ou se rendent régulièrement dans votre zone, mais aussi celles qui ont montré un intérêt pour cette zone.",
+      "« Présence » : vos annonces ne touchent que les personnes susceptibles de se trouver dans votre zone, ou de s'y rendre régulièrement."
+    ]},
+    {"p": "La première option est celle que Google applique par défaut et qu'il recommande. Google donne lui-même un exemple : une personne à Paris qui cherche « taxi Los Angeles » est considérée comme intéressée par Los Angeles. Elle peut donc voir les annonces d'un taxi de Los Angeles."},
+    {"h2": "Pour qui changer le réglage"},
+    {"p": "L'option par défaut n'est pas mauvaise en soi. Elle convient bien à un hôtel, un gîte ou un restaurant touristique. Leurs clients préparent souvent leur venue depuis une autre ville. Une chambre d'hôtes près d'Annecy a tout intérêt à être vue par un Lyonnais qui cherche un week-end au bord du lac."},
+    {"p": "À l'inverse, l'option « Présence » est souvent plus adaptée quand vous vous déplacez chez le client ou quand il vient chez vous au quotidien :"},
+    {"liste": [
+      "les artisans du bâtiment : plombier, électricien, couvreur, menuisier ;",
+      "les dépanneurs et services à domicile ;",
+      "les commerces de proximité : boulangerie, pressing, fleuriste ;",
+      "les professions libérales qui reçoivent sur place : kinésithérapeute, ostéopathe, avocat."
+    ]},
+    {"p": "Il existe des exceptions. Un fleuriste reçoit aussi des commandes de personnes éloignées qui veulent faire livrer un bouquet à un proche. À vous de juger d'où viennent vraiment vos clients."},
+    {"h2": "Ce qu'il faut savoir avant de cliquer"},
+    {"p": "Google précise que le ciblage s'appuie sur plusieurs signaux, comme les réglages et la position de l'appareil. Il n'est donc jamais exact à cent pour cent. Passer en « Présence » réduit les clics lointains, sans les supprimer tous."},
+    {"p": "Ce réglage réduit aussi le nombre de personnes touchées. C'est le but, mais surveillez vos résultats dans les semaines qui suivent. Si les appels baissent, comparez avec la période précédente avant de conclure."},
+    {"p": "Enfin, le réglage se fait campagne par campagne. Si vous en avez plusieurs, une par service ou par ville par exemple, vérifiez chacune d'elles."}
+  ],
+  "conseil": {
+    "titre": "Vérifiez votre zone de diffusion aujourd'hui",
+    "texte": "Dix minutes dans votre compte Google Ads suffisent :",
+    "etapes": [
+      "Ouvrez votre campagne, puis ses paramètres, et cherchez la partie consacrée aux zones géographiques.",
+      "Dépliez les options de zone et regardez laquelle est cochée : « Présence ou intérêt » ou « Présence ».",
+      "Si vos clients sont tous dans votre secteur, choisissez « Présence » et enregistrez.",
+      "Notez la date du changement et comparez vos appels et demandes de devis dans un mois."
+    ]
+  },
+  "mot": {"terme": "Ciblage géographique", "definition": "Le réglage qui indique à Google Ads dans quelles zones vos annonces peuvent s'afficher : un pays, une région, une ville ou un rayon autour d'une adresse."},
+  "enbref": [
+    "Par défaut, Google Ads montre aussi vos annonces à des personnes simplement intéressées par votre zone.",
+    "Pour un artisan ou un commerce de proximité, l'option « Présence » est souvent plus adaptée.",
+    "Le réglage se fait par campagne : vérifiez-les toutes, puis suivez vos résultats."
+  ],
+  "annonce": {"titre": "Des annonces vues par vos vrais clients", "texte": "Maliboo crée et pilote vos campagnes Google Ads : zone de diffusion, mots clés, annonces et suivi régulier des résultats.", "lien": "https://www.maliboo-referencement.fr/referencement-payant-google-ads/", "bouton": "Voir l'offre"}
+}
