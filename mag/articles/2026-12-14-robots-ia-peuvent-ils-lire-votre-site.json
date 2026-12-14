@@ -1,0 +1,55 @@
+{
+  "slug": "robots-ia-peuvent-ils-lire-votre-site",
+  "date": "2026-12-14",
+  "rubrique": "ia",
+  "titre": "Les robots des IA peuvent-ils lire votre site ?",
+  "titre_seo": "ChatGPT, Perplexity : vérifier que les robots des IA peuvent lire votre site",
+  "description": "Pour citer une entreprise, un assistant IA doit d'abord pouvoir lire son site. Un réglage oublié suffit à lui fermer la porte. Comment le vérifier en cinq minutes.",
+  "chapeau": "Avant de citer une entreprise, un assistant IA envoie un robot lire son site. Si la porte est fermée, il ne lit rien. Et elle est parfois fermée sans que le propriétaire le sache.",
+  "corps": [
+    {"p": "Nous avons parlé ici de pages précises et d'informations cohérentes. Tout cela suppose une chose : que les robots puissent entrer. C'est le premier point à vérifier quand une entreprise n'apparaît jamais dans les réponses des IA."},
+    {"h2": "Un petit fichier qui fait office de portier"},
+    {"p": "À la racine de presque tous les sites se trouve un fichier texte appelé robots.txt. Il dit aux robots ce qu'ils ont le droit de lire. Chaque robot y est désigné par son nom. Une ligne « Disallow: / » placée sous ce nom lui ferme tout le site."},
+    {"p": "Ce fichier est souvent posé par le créateur du site, une extension ou l'hébergeur. Ensuite, plus personne ne le regarde. Certaines entreprises ont aussi fermé la porte aux IA par précaution, il y a un ou deux ans, sans mesurer ce que cela change aujourd'hui."},
+    {"h2": "Tous les robots ne font pas le même travail"},
+    {"p": "Les grands acteurs distinguent désormais deux usages : entraîner leurs modèles, et alimenter leurs réponses. La nuance compte."},
+    {"liste": [
+      "« GPTBot » collecte des textes qui peuvent servir à entraîner les modèles d'OpenAI.",
+      "« OAI-SearchBot » sert à faire apparaître des sites dans la recherche de ChatGPT. OpenAI précise qu'un site qui le bloque n'est pas montré dans ces réponses.",
+      "« PerplexityBot » affiche et relie des sites dans les résultats de Perplexity. Selon Perplexity, il ne sert pas à entraîner de modèle.",
+      "« Google-Extended » concerne l'usage de vos pages par les modèles d'IA de Google. Google précise qu'il ne change rien à votre présence ni à votre classement dans la recherche Google."
+    ]},
+    {"p": "Vous pouvez donc refuser que vos textes servent à l'entraînement, tout en laissant les assistants vous trouver et vous citer. Pour une entreprise locale, c'est souvent le bon compromis."},
+    {"h2": "Le piège des réglages par défaut"},
+    {"p": "Le fichier robots.txt n'est pas le seul portier. Cloudflare, un service que beaucoup de sites utilisent pour leur sécurité et leur vitesse, bloque par défaut depuis juillet 2025 les robots d'IA qui viennent collecter du contenu sans autorisation. À l'inscription d'un nouveau site, il pose la question au propriétaire. Ce réglage peut être changé à tout moment."},
+    {"p": "Prenons un serrurier de Valence. Son neveu a refait le site l'an dernier et l'a placé derrière Cloudflare, en acceptant les réglages proposés sans les lire. Le site s'affiche très bien dans Google. Mais selon ces réglages, certains robots d'IA peuvent être refoulés à l'entrée. Le serrurier peut avoir les meilleures pages de la ville : un assistant qui ne peut pas les lire ne s'en servira pas."},
+    {"h2": "Une condition, pas une promesse"},
+    {"p": "Ouvrir la porte ne suffit pas à être cité. Les réponses des IA dépendent aussi de la qualité de vos pages, de votre réputation en ligne et de la question posée. Elles changent d'un jour à l'autre. Mais une porte fermée réduit vos chances avant même que la partie commence."},
+    {"p": "Enfin, soyez patient après une correction. OpenAI indique par exemple qu'il faut compter environ 24 heures pour qu'une modification du fichier robots.txt soit prise en compte par sa recherche."}
+  ],
+  "conseil": {
+    "titre": "Vérifiez votre portier en cinq minutes",
+    "texte": "Aucune compétence technique n'est nécessaire pour ce premier contrôle :",
+    "etapes": [
+      "Tapez l'adresse de votre site suivie de /robots.txt, par exemple « www.votresite.fr/robots.txt ».",
+      "Cherchez les noms OAI-SearchBot et PerplexityBot, ainsi qu'une ligne « User-agent: * ».",
+      "Si l'un d'eux est suivi de « Disallow: / », demandez à la personne qui gère votre site de lever ce blocage pour les robots de recherche.",
+      "Si votre site passe par Cloudflare, demandez-lui aussi de vérifier le réglage réservé aux robots d'IA."
+    ]
+  },
+  "mot": {
+    "terme": "robots.txt",
+    "definition": "Un fichier texte placé à la racine d'un site, qui indique aux robots des moteurs de recherche et des IA les pages qu'ils peuvent lire. Chacun peut le consulter en ajoutant /robots.txt à l'adresse du site."
+  },
+  "enbref": [
+    "Un assistant IA ne peut citer que ce que son robot a pu lire.",
+    "Les robots d'entraînement et les robots de recherche se règlent séparément.",
+    "Vérifiez votre fichier robots.txt et, le cas échéant, vos réglages Cloudflare."
+  ],
+  "annonce": {
+    "titre": "Votre site est-il ouvert aux IA ?",
+    "texte": "Maliboo vérifie que les assistants IA peuvent lire votre site, puis pose les questions de vos clients à ChatGPT, Gemini et Perplexity pour voir qui est cité.",
+    "lien": "https://www.maliboo-referencement.fr/agence-geo-referencement-ia/",
+    "bouton": "Demander un diagnostic"
+  }
+}
