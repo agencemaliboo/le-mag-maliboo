@@ -1,5 +1,18 @@
 [
  {
+  "slug": "page-absente-google-search-console",
+  "titre": "Une page de votre site introuvable sur Google ? La Search Console vous dit pourquoi",
+  "chapeau": "Vous avez ajouté une page à votre site, mais Google semble l'ignorer. Avant de tout refaire, posez la question à Google lui-même. Son outil gratuit, la Search Console, vous dit si la page est connue et, souvent, pourquoi elle ne l'est pas.",
+  "code": "google",
+  "rubrique": "Sur Google",
+  "date": "2026-12-17",
+  "date_fr": "jeudi 17 décembre 2026",
+  "minutes": 3,
+  "url": "https://www.referencement-maliboo.com/page-absente-google-search-console/",
+  "image": "https://www.referencement-maliboo.com/page-absente-google-search-console/illustration.svg",
+  "conseil": "Contrôlez vos trois pages clés aujourd'hui"
+ },
+ {
   "slug": "robots-ia-peuvent-ils-lire-votre-site",
   "titre": "Les robots des IA peuvent-ils lire votre site ?",
   "chapeau": "Avant de citer une entreprise, un assistant IA envoie un robot lire son site. Si la porte est fermée, il ne lit rien. Et elle est parfois fermée sans que le propriétaire le sache.",

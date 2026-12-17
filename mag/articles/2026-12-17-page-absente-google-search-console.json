@@ -1,0 +1,49 @@
+{
+  "slug": "page-absente-google-search-console",
+  "date": "2026-12-17",
+  "rubrique": "google",
+  "titre": "Une page de votre site introuvable sur Google ? La Search Console vous dit pourquoi",
+  "titre_seo": "Page absente de Google : la vérifier avec la Search Console",
+  "description": "Votre nouvelle page n'apparaît pas sur Google ? Vérifiez son indexation avec l'outil d'inspection d'URL de la Search Console, comprenez les motifs de non-indexation et demandez une exploration.",
+  "chapeau": "Vous avez ajouté une page à votre site, mais Google semble l'ignorer. Avant de tout refaire, posez la question à Google lui-même. Son outil gratuit, la Search Console, vous dit si la page est connue et, souvent, pourquoi elle ne l'est pas.",
+  "corps": [
+    {"p": "Une paysagiste de Valence a créé une page sur ses jardins sans arrosage. Trois semaines plus tard, impossible de la trouver sur Google, même en tapant le titre exact. Elle pense à un problème de site. En réalité, elle ne sait pas encore si Google a seulement vu la page."},
+    {"h2": "Être sur le site ne veut pas dire être sur Google"},
+    {"p": "Pour apparaître dans les résultats, une page doit d'abord être explorée par le robot de Google, puis ajoutée à son index, une sorte d'immense catalogue. Tant qu'elle n'y figure pas, elle ne peut pas sortir, quelle que soit sa qualité."},
+    {"p": "Google prévient lui-même que cela prend du temps : de quelques jours à quelques semaines. Il précise aussi qu'il n'indexe pas toutes les pages qu'il trouve. Une page indexée n'a donc rien d'automatique, et elle n'est pas pour autant assurée d'être bien placée."},
+    {"h2": "L'outil d'inspection d'URL : la réponse page par page"},
+    {"p": "La Search Console est gratuite. Une fois votre site validé, collez l'adresse d'une page dans la barre de recherche tout en haut. Google affiche alors son verdict : « L'URL est sur Google » ou « L'URL n'est pas sur Google »."},
+    {"p": "Dans le second cas, l'outil donne le plus souvent une raison. Il indique aussi la date de la dernière exploration, ou qu'aucune n'a eu lieu. Le bouton « Tester l'URL en direct » vérifie en plus que Google peut bien ouvrir la page aujourd'hui."},
+    {"h2": "Les motifs que l'on rencontre le plus"},
+    {"p": "Le rapport « Indexation des pages » liste toutes les pages non indexées, rangées par motif. Voici ceux qui reviennent souvent sur les sites de petites entreprises :"},
+    {"liste": [
+      "« URL marquée “noindex” » : une case cochée dans l'outil du site demande à Google d'ignorer la page. C'est fréquent après une refonte, quand le site en travaux a été mis en ligne tel quel.",
+      "« Introuvable (404) » : la page n'existe plus, ou un lien pointe vers une mauvaise adresse.",
+      "« Page avec redirection » : l'adresse renvoie vers une autre page. C'est normal pour une ancienne adresse.",
+      "« Détectée, actuellement non indexée » : Google connaît l'adresse mais ne l'a pas encore explorée.",
+      "« Explorée, actuellement non indexée » : Google a lu la page et a choisi, pour l'instant, de ne pas l'ajouter. Une page trop courte ou très proche d'une autre en est souvent la cause."
+    ]},
+    {"p": "Tous ces motifs ne sont pas des erreurs. Google rappelle qu'un site n'a pas à avoir 100 % de ses adresses indexées. Ce qui compte, ce sont vos pages importantes : l'accueil, vos services, votre contact."},
+    {"h2": "Demander l'indexation, sans s'acharner"},
+    {"p": "Une fois le problème corrigé, ou pour une page toute neuve, cliquez sur « Demander une indexation » dans l'outil d'inspection. Google placera la page dans sa file d'attente."},
+    {"p": "Inutile de recommencer tous les jours. Google indique que les demandes répétées pour une même adresse n'accélèrent rien. Le nombre de demandes est d'ailleurs limité chaque jour. Et la demande ne garantit pas l'indexation : si la page n'apporte rien de plus que les autres, mieux vaut l'enrichir."},
+    {"p": "Pour notre paysagiste, le verdict était simple : Google ne connaissait pas encore la page. Elle a ajouté un lien vers elle depuis son accueil, puis demandé l'indexation. C'est souvent ce premier diagnostic qui évite des semaines d'attente pour rien."}
+  ],
+  "conseil": {
+    "titre": "Contrôlez vos trois pages clés aujourd'hui",
+    "texte": "Il suffit d'un accès à la Search Console de votre site, ou de la personne qui le gère :",
+    "etapes": [
+      "Ouvrez la Search Console et choisissez votre site. Si vous n'y avez pas accès, demandez à votre prestataire de vous ajouter comme utilisateur.",
+      "Collez dans la barre du haut l'adresse de votre page d'accueil, puis celles de vos deux pages de services les plus importantes.",
+      "Pour chaque page « pas sur Google », lisez le motif indiqué et corrigez-le, ou transmettez-le à la personne qui s'occupe du site.",
+      "Cliquez ensuite sur « Demander une indexation », une seule fois, et revérifiez dans deux semaines."
+    ]
+  },
+  "mot": {"terme": "Indexation", "definition": "L'ajout d'une page au catalogue de Google après la visite de son robot. Une page non indexée ne peut pas apparaître dans les résultats de recherche."},
+  "enbref": [
+    "Une page publiée n'est pas forcément connue de Google : vérifiez-la dans la Search Console.",
+    "L'outil d'inspection d'URL indique si la page est indexée et, souvent, pourquoi elle ne l'est pas.",
+    "Demandez l'indexation une seule fois après correction : répéter la demande n'accélère rien."
+  ],
+  "annonce": {"titre": "Un site que Google lit bien", "texte": "Maliboo vérifie l'indexation de vos pages, corrige les blocages et travaille vos contenus pour Google.", "lien": "https://www.maliboo-referencement.fr/referencement-naturel-google/", "bouton": "Voir l'offre"}
+}
