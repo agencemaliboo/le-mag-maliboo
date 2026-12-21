@@ -7,34 +7,135 @@
   "description": "Avec le composant Appel, votre numéro de téléphone s'affiche sous votre annonce Google Ads. Un client pressé vous appelle en un geste. Comment l'ajouter, le régler sur vos horaires et éviter qu'il soit refusé.",
   "chapeau": "Quand une fuite d'eau inonde la cuisine, personne ne remplit un formulaire. On appelle. Si votre annonce Google Ads n'affiche pas votre numéro, vous obligez ce client à passer par votre site, et il risque d'appeler un concurrent avant.",
   "corps": [
-    {"p": "Prenons un plombier installé à Angers. Ses annonces s'affichent bien quand on cherche « plombier urgence Angers ». Mais pour le joindre, il faut cliquer, attendre que la page se charge, puis chercher le numéro. Sur un téléphone, chaque étape en plus fait perdre des appels."},
-    {"p": "Google Ads propose une solution simple : le composant Appel. Il ajoute votre numéro de téléphone à vos annonces."},
-    {"h2": "Ce que voit votre client"},
-    {"p": "Sur un téléphone, un bouton d'appel s'affiche sous l'annonce. Le client appuie dessus et votre téléphone sonne. Il n'a pas besoin de passer par votre site."},
-    {"p": "Sur un ordinateur, un bouton « Appeler » apparaît. En cliquant dessus, la personne voit votre numéro, accompagné d'un code QR qui permet de lancer l'appel depuis son téléphone."},
-    {"p": "Côté budget, rien de particulier : un clic sur le bouton d'appel vous coûte le même prix qu'un clic sur le titre de l'annonce."},
-    {"h2": "Pour qui c'est utile"},
-    {"p": "Le composant Appel rend surtout service quand vos clients préfèrent parler à quelqu'un :"},
-    {"liste": [
-      "les dépannages et urgences : plomberie, serrurerie, chauffage, vitrerie ;",
-      "les demandes de devis qui demandent quelques questions : couverture, rénovation, déménagement ;",
-      "les rendez-vous : garage, cabinet de kinésithérapie, salon de coiffure ;",
-      "les commerces où l'on appelle pour vérifier un stock ou réserver une table."
-    ]},
-    {"h2": "Ne sonnez que lorsque vous pouvez répondre"},
-    {"p": "Un appel qui tombe sur une messagerie le dimanche soir vous coûte un clic, et souvent un client. Dans les options avancées du composant, Google Ads permet de limiter son affichage à certains jours et à certaines heures."},
-    {"p": "Réglez-le sur les horaires où quelqu'un décroche vraiment. Si vous êtes seul sur les chantiers le matin, choisissez plutôt la fin de journée. En dehors de ces créneaux, vos annonces continuent de s'afficher, sans le bouton d'appel."},
-    {"h2": "Pourquoi un numéro peut être refusé"},
-    {"p": "Google vérifie que le numéro appartient bien à l'entreprise qui fait la publicité. Quelques règles à connaître :"},
-    {"liste": [
-      "le numéro doit figurer sur votre site internet, écrit de façon identique, ou bien votre site doit être validé dans la Search Console ;",
-      "les numéros de fax et les numéros surtaxés dits « premium » ne sont pas acceptés ;",
-      "un outil qui change le numéro affiché sur votre site peut gêner la vérification."
-    ]},
-    {"p": "Si la vérification bloque, Google recommande de relier la Search Console de votre site à votre compte, puis de soumettre à nouveau le composant."},
-    {"h2": "Comptez les appels, pas seulement les clics"},
-    {"p": "Un bouton d'appel n'a de valeur que s'il amène des clients. Google Ads permet de compter certains appels comme des conversions, par exemple ceux qui dépassent une durée que vous fixez. Les appels plus courts, souvent des erreurs, ne sont alors pas comptés."},
-    {"p": "Attention si vos campagnes utilisent des enchères automatiques : ces conversions peuvent influencer la façon dont Google ajuste vos enchères. Fixez donc une durée qui correspond à un vrai échange avec un client."}
+    {
+      "p": "Prenons un plombier installé à Angers. Ses annonces s'affichent bien quand on cherche « plombier urgence Angers ». Mais pour le joindre, il faut cliquer, attendre que la page se charge, puis chercher le numéro en bas de l'écran. Sur un téléphone, chaque étape en plus fait perdre des clients."
+    },
+    {
+      "p": "Or la plupart des urgences se cherchent sur un téléphone, souvent dans la précipitation. La personne a les pieds dans l'eau ou la porte claquée derrière elle. Elle veut parler à quelqu'un, tout de suite."
+    },
+    {
+      "p": "Google Ads propose une solution simple : le composant Appel. Il ajoute votre numéro de téléphone à vos annonces. C'est l'un des réglages les plus utiles pour un artisan, et l'un des plus souvent oubliés."
+    },
+    {
+      "h2": "Ce que voit votre client"
+    },
+    {
+      "p": "Sur un téléphone, un bouton d'appel s'affiche sous l'annonce. Le client appuie dessus et votre téléphone sonne. Il n'a pas besoin de passer par votre site."
+    },
+    {
+      "p": "Sur un ordinateur, un bouton « Appeler » apparaît. En cliquant dessus, la personne voit votre numéro, accompagné d'un code QR. Elle le scanne avec son téléphone, qui lance l'appel."
+    },
+    {
+      "p": "Le client garde le choix. Il peut toujours cliquer sur le titre de l'annonce pour visiter votre site, lire vos tarifs ou regarder vos réalisations. Le bouton d'appel ajoute simplement un chemin plus court."
+    },
+    {
+      "h2": "Ce que cela vous coûte"
+    },
+    {
+      "p": "Côté budget, rien de particulier. Un clic sur le bouton d'appel vous est facturé comme un clic sur le titre de l'annonce, au même prix. Vous ne payez donc pas davantage parce que le client a choisi d'appeler plutôt que de visiter votre site."
+    },
+    {
+      "p": "La vraie question est ailleurs : ce clic ne sert à rien si personne ne décroche. C'est pourquoi le réglage des horaires, plus bas, compte autant que le numéro lui-même."
+    },
+    {
+      "h2": "Pour qui c'est utile"
+    },
+    {
+      "p": "Le composant Appel rend surtout service quand vos clients préfèrent parler à quelqu'un :"
+    },
+    {
+      "liste": [
+        "les dépannages et urgences : plomberie, serrurerie, chauffage, vitrerie ;",
+        "les demandes de devis qui demandent quelques questions : couverture, rénovation, déménagement ;",
+        "les rendez-vous : garage, cabinet de kinésithérapie, salon de coiffure ;",
+        "les commerces où l'on appelle pour vérifier un stock ou réserver une table."
+      ]
+    },
+    {
+      "p": "Il est moins utile si vous ne pouvez presque jamais répondre, ou si vos clients préfèrent écrire. Une boutique en ligne qui vend surtout par son site, par exemple, a souvent intérêt à mettre en avant ses pages produits plutôt que son standard."
+    },
+    {
+      "h2": "Ne sonnez que lorsque vous pouvez répondre"
+    },
+    {
+      "p": "Un appel qui tombe sur une messagerie le dimanche soir vous coûte un clic, et souvent un client. Dans les options avancées du composant, Google Ads permet de limiter son affichage à certains jours et à certaines heures."
+    },
+    {
+      "p": "Réglez-le sur les horaires où quelqu'un décroche vraiment, pas sur vos horaires d'ouverture théoriques. Si vous êtes seul sur les chantiers le matin, choisissez plutôt la fin de journée. Si votre conjoint ou un collègue prend les appels au bureau, calez-vous sur sa présence."
+    },
+    {
+      "p": "En dehors de ces créneaux, vos annonces continuent de s'afficher, sans le bouton d'appel. Le client peut alors passer par votre site et vous laisser une demande de devis."
+    },
+    {
+      "p": "Pensez aussi à votre messagerie. Un message court, avec votre nom, votre métier et le moment où vous rappelez, rassure la personne qui tombe dessus. Un répondeur générique, à l'inverse, la pousse vers le concurrent suivant."
+    },
+    {
+      "h2": "Quel numéro choisir"
+    },
+    {
+      "p": "Google Ads accepte la plupart des numéros : fixe, portable, numéro gratuit. Les numéros à coût partagé sont aussi acceptés, mais Google affiche alors une mention indiquant que l'appel peut être facturé en plus. Les numéros de fax et les numéros surtaxés dits « premium » sont refusés."
+    },
+    {
+      "p": "Le plus simple reste d'utiliser le numéro que vos clients connaissent déjà : celui de votre site et de votre fiche Google. Un seul numéro, partout, évite les confusions et facilite la vérification."
+    },
+    {
+      "h2": "Pourquoi un numéro peut être refusé"
+    },
+    {
+      "p": "Google vérifie que le numéro appartient bien à l'entreprise qui fait la publicité. Quelques règles à connaître :"
+    },
+    {
+      "liste": [
+        "le numéro doit figurer sur votre site internet, écrit de façon identique, ou bien votre site doit être validé dans la Search Console ;",
+        "un outil qui change automatiquement le numéro affiché sur votre site, comme certains services de suivi d'appels, peut gêner la vérification ;",
+        "si votre prestataire a installé la balise Google par un gestionnaire de balises, Google conseille plutôt de la placer directement dans le code de votre site."
+      ]
+    },
+    {
+      "p": "Si la vérification bloque, Google recommande de relier la Search Console de votre site à votre compte, puis de soumettre à nouveau le composant. Si vous ne savez pas qui gère ces réglages, demandez-le à la personne qui a créé votre site."
+    },
+    {
+      "h2": "Comptez les appels, pas seulement les clics"
+    },
+    {
+      "p": "Un bouton d'appel n'a de valeur que s'il amène des clients. Google Ads permet de compter certains appels comme des conversions, c'est-à-dire comme des résultats utiles. Pour cela, le suivi des appels doit être activé dans les paramètres de votre compte. Il ne fonctionne que pour les annonces du Réseau de Recherche, celles qui s'affichent dans les résultats de Google."
+    },
+    {
+      "p": "Vous fixez ensuite une durée minimale. Les appels plus courts, souvent des erreurs ou des raccrochages, ne sont pas comptés. Vérifiez aussi que l'action de conversion « Appels à partir des annonces » est active et définie comme objectif principal."
+    },
+    {
+      "p": "Attention si vos campagnes utilisent des enchères automatiques : ces conversions peuvent influencer la façon dont Google ajuste vos enchères. Fixez donc une durée qui correspond à un vrai échange avec un client, pas à un simple « allô, vous êtes ouvert ? »."
+    },
+    {
+      "h2": "Préparez l'accueil au téléphone"
+    },
+    {
+      "p": "Le composant Appel amène le client jusqu'à vous. La suite se joue au bout du fil. Prenons une carrossière installée à Poitiers. Elle répond entre deux réparations, les mains pleines. Les appels sont courts, et elle oublie souvent de noter le nom ou le numéro de la personne."
+    },
+    {
+      "p": "Quelques habitudes simples changent beaucoup de choses :"
+    },
+    {
+      "liste": [
+        "gardez un carnet ou une note sur votre téléphone pour noter chaque demande : nom, numéro, besoin ;",
+        "demandez systématiquement « Comment nous avez-vous trouvé ? » : vous saurez si l'appel vient de vos annonces, de votre fiche Google ou du bouche-à-oreille ;",
+        "rappelez le jour même les appels manqués, avant que le client ne trouve quelqu'un d'autre."
+      ]
+    },
+    {
+      "p": "Au bout d'un mois, ce carnet vous dira plus de choses que n'importe quel tableau de bord : combien d'appels, pour quels travaux, et combien sont devenus des chantiers."
+    },
+    {
+      "h2": "Les erreurs que l'on voit souvent"
+    },
+    {
+      "liste": [
+        "afficher le numéro tous les jours, à toute heure, alors que personne ne répond le soir ;",
+        "mettre un numéro différent de celui du site, ce qui bloque la vérification ;",
+        "ne jamais regarder si le composant a été approuvé ;",
+        "compter chaque appel comme un client, même ceux qui durent trois secondes."
+      ]
+    }
   ],
   "conseil": {
     "titre": "Ajoutez votre numéro à vos annonces dès aujourd'hui",
@@ -46,11 +147,19 @@
       "Revenez dans quelques jours pour vérifier qu'il a été approuvé et qu'il s'affiche."
     ]
   },
-  "mot": {"terme": "Composant Appel", "definition": "Un élément que l'on ajoute à une annonce Google Ads pour y afficher un numéro de téléphone. Il permet au client de vous appeler directement depuis l'annonce."},
+  "mot": {
+    "terme": "Composant Appel",
+    "definition": "Un élément que l'on ajoute à une annonce Google Ads pour y afficher un numéro de téléphone. Il permet au client de vous appeler directement depuis l'annonce."
+  },
   "enbref": [
     "Le composant Appel affiche votre numéro sous vos annonces Google Ads : le client vous appelle en un geste.",
     "Un clic sur le bouton d'appel coûte le même prix qu'un clic sur l'annonce : réglez-le sur vos heures de disponibilité.",
     "Pour être accepté, le numéro doit en principe figurer sur votre site, écrit de la même façon."
   ],
-  "annonce": {"titre": "Des annonces qui font sonner votre téléphone", "texte": "Maliboo crée et pilote vos campagnes Google Ads : mots clés, annonces, composants et suivi des appels et des demandes de devis.", "lien": "https://www.maliboo-referencement.fr/referencement-payant-google-ads/", "bouton": "Voir l'offre"}
+  "annonce": {
+    "titre": "Des annonces qui font sonner votre téléphone",
+    "texte": "Maliboo crée et pilote vos campagnes Google Ads : mots clés, annonces, composants et suivi des appels et des demandes de devis.",
+    "lien": "https://www.maliboo-referencement.fr/referencement-payant-google-ads/",
+    "bouton": "Voir l'offre"
+  }
 }

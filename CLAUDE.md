@@ -37,7 +37,7 @@ Construire le site : `cd mag && python3 mag_b.py prod` (réécrit `docs/`). Aper
 
 ## Règles de rédaction
 
-- Français, vouvoiement, phrases courtes, ton concret. 450 à 700 mots. Guillemets français « », espaces avant : ; ? ! (le générateur pose les espaces insécables).
+- Français, vouvoiement, phrases courtes, ton concret. Au moins 1000 mots pour le texte principal (chapeau et corps), jamais moins (demande de Laurent, décembre 2026). Guillemets français « », espaces avant : ; ? ! (le générateur pose les espaces insécables).
 - Chaque article contient un conseil applicable tout de suite.
 - Aucun nom de client de Maliboo sans l'accord de Laurent. Aucune promesse chiffrée de résultat. Jamais de garantie sur les réponses des IA.
 - Toujours un lien vers maliboo-referencement.fr dans le bloc `annonce`.
