@@ -1,0 +1,138 @@
+{
+  "slug": "ia-information-fausse-sur-votre-entreprise",
+  "date": "2026-12-24",
+  "rubrique": "ia",
+  "titre": "ChatGPT se trompe sur votre entreprise ? Remontez à la source de l'erreur",
+  "titre_seo": "ChatGPT se trompe sur votre entreprise : corriger l'erreur",
+  "description": "Mauvais horaires, ancienne adresse, service que vous ne proposez pas : comment repérer les erreurs des IA sur votre entreprise, trouver d'où elles viennent et les faire corriger.",
+  "chapeau": "Horaires périmés, ancien numéro, service que vous n'avez jamais proposé : une IA peut se tromper sur vous avec beaucoup d'assurance. On ne corrige pas sa réponse directement. On corrige ce qu'elle a lu.",
+  "corps": [
+    {
+      "p": "Un chauffagiste de Limoges reçoit un appel agacé. La cliente s'est présentée à son atelier, et elle a trouvé porte close. L'adresse venait de ChatGPT. Elle était juste, mais il y a trois ans. Depuis, l'entreprise a déménagé de l'autre côté de la ville."
+    },
+    {
+      "p": "Le chauffagiste n'a rien fait de mal. Il n'a même jamais ouvert ChatGPT. Pourtant, c'est lui qui a perdu un chantier. Le calme de la fin d'année est un bon moment pour vérifier ce que les assistants racontent sur vous, et remettre les choses en ordre."
+    },
+    {
+      "h2": "Pourquoi une IA se trompe sur vous"
+    },
+    {
+      "p": "Il y a deux cas très différents, et la solution n'est pas la même."
+    },
+    {
+      "p": "Premier cas : l'assistant répond de mémoire. Il s'appuie sur ce qu'il a appris pendant son entraînement, qui s'arrête à une certaine date. S'il sait peu de choses sur vous, il peut combler les trous. OpenAI, l'éditeur de ChatGPT, le reconnaît : son outil peut produire des réponses inexactes, et paraître sûr de lui même quand il se trompe."
+    },
+    {
+      "p": "Second cas : l'assistant cherche sur le web avant de répondre. Il lit quelques pages, puis les résume. L'erreur vient alors souvent d'une page bien réelle : un vieil annuaire, une fiche oubliée, un ancien article. OpenAI prévient d'ailleurs que les résultats et les sources cités peuvent être incomplets, dépassés ou faux."
+    },
+    {
+      "p": "Ce second cas est le plus intéressant pour vous. Quand l'erreur vient d'une page, on peut retrouver cette page. Et souvent, la faire corriger."
+    },
+    {
+      "h2": "Commencez par poser les bonnes questions"
+    },
+    {
+      "p": "Ne demandez pas seulement « que sais-tu de mon entreprise ? ». Posez les questions d'un client pressé, avec le nom exact de votre entreprise et votre ville. Ce sont les réponses pratiques qui font perdre des ventes quand elles sont fausses."
+    },
+    {
+      "liste": [
+        "« Quelle est l'adresse de [votre entreprise] à [votre ville] ? »",
+        "« Quel est son numéro de téléphone ? »",
+        "« Quels sont ses horaires, et est-ce ouvert le samedi ? »",
+        "« Quels services propose-t-elle, et dans quelles communes ? »",
+        "« Est-ce que cette entreprise existe toujours ? »"
+      ]
+    },
+    {
+      "p": "Faites le test dans ChatGPT et dans Gemini, puis tapez les mêmes questions dans Google pour voir si un Aperçu IA s'affiche. Ouvrez à chaque fois une nouvelle conversation : sinon, l'assistant peut s'appuyer sur ce que vous venez de lui dire."
+    },
+    {
+      "p": "Notez chaque réponse dans un tableau tout simple : la question, l'assistant, la réponse, et une colonne « juste ou faux ». Les réponses varient d'un essai à l'autre. Une erreur vue une seule fois mérite un second test. Une erreur qui revient mérite une enquête."
+    },
+    {
+      "p": "Regardez le numéro de téléphone avec une attention particulière. Un mauvais horaire agace un client. Un mauvais numéro le fait disparaître : il appelle quelqu'un d'autre, et vous ne le saurez jamais. Comparez chaque chiffre avec celui de votre site, et composez le numéro vous-même au moindre doute."
+    },
+    {
+      "h2": "Remontez jusqu'à la page fautive"
+    },
+    {
+      "p": "Dans ChatGPT, quand la réponse s'appuie sur le web, des liens vers les sources l'accompagnent. Sur ordinateur, un bouton « Sources », ou le menu à trois points placé sous la réponse, affiche la liste complète. Dans les Aperçus IA de Google, les liens vers les pages utilisées sont également visibles."
+    },
+    {
+      "p": "Ouvrez ces pages une par une et cherchez l'information fausse. Vous tomberez le plus souvent sur l'un de ces coupables :"
+    },
+    {
+      "liste": [
+        "Un annuaire professionnel où figure encore votre ancienne adresse.",
+        "Une deuxième fiche Google, créée il y a longtemps et jamais fermée.",
+        "Une page de votre propre site que personne n'a mise à jour.",
+        "Une page Facebook abandonnée, avec d'anciens horaires.",
+        "La page d'une autre entreprise qui porte presque le même nom que vous."
+      ]
+    },
+    {
+      "p": "Si aucune source n'est affichée, demandez à l'assistant de chercher sur le web et d'indiquer ses sources. Si l'erreur disparaît, il répondait sans doute de mémoire. Si elle reste, les sources affichées vous donnent une piste."
+    },
+    {
+      "h2": "Corrigez dans le bon ordre"
+    },
+    {
+      "p": "Commencez par ce que vous maîtrisez : votre site et votre fiche Google. Vérifiez le nom, l'adresse, le téléphone, les horaires et les services. Google explique que les informations de ses fiches viennent notamment des propriétaires, du contenu des sites web, de données fournies par des tiers et des internautes. Une erreur sur votre site peut donc se retrouver ailleurs."
+    },
+    {
+      "p": "Passez ensuite aux annuaires. Beaucoup permettent au professionnel de reprendre la main sur sa fiche, ou de demander une correction par formulaire. Si l'on vous propose de le faire contre paiement, lisez bien les conditions avant d'accepter."
+    },
+    {
+      "p": "Enfin, écrivez noir sur blanc ce qui prête à confusion. Le chauffagiste de Limoges a ajouté une phrase à sa page de contact : « Depuis 2023, notre atelier se trouve rue des Tanneurs. Nous n'avons plus de local avenue de la Gare. » Une phrase aussi claire aide vos clients autant que les robots."
+    },
+    {
+      "p": "Si l'on vous confond avec une entreprise au nom voisin, précisez partout votre métier et votre ville à côté de votre nom. « Martin Chauffage, chauffagiste à Limoges » se confond moins facilement que « Martin »."
+    },
+    {
+      "h2": "Signalez l'erreur, sans trop en attendre"
+    },
+    {
+      "p": "Sous chaque Aperçu IA, Google affiche un pouce vers le haut et un pouce vers le bas. Le second permet de signaler un problème, de choisir un motif et d'ajouter une précision. Soyez factuel : l'information fausse, l'information juste, et l'adresse de la page qui le prouve."
+    },
+    {
+      "p": "Dans ChatGPT, répondez à l'assistant en lui donnant la bonne page à consulter. Cela peut corriger la conversation en cours. Mais ne comptez pas dessus pour changer la réponse donnée à vos clients : c'est la correction des pages publiques qui compte."
+    },
+    {
+      "p": "Un signalement reste utile, surtout si l'erreur est grave, comme un mauvais numéro de téléphone. Il ne remplace jamais le travail sur les sources."
+    },
+    {
+      "h2": "Combien de temps avant que la réponse change ?"
+    },
+    {
+      "p": "Personne ne peut vous donner de date. Les assistants doivent relire les pages corrigées, et ils ne le font pas tous au même rythme. Une réponse donnée de mémoire peut rester fausse plus longtemps qu'une réponse tirée du web."
+    },
+    {
+      "p": "Aucune agence ne peut non plus garantir ce qu'une IA dira de vous. En revanche, plus vos informations sont identiques partout, moins l'assistant a de raisons d'hésiter. Refaites le test chaque mois, avec les mêmes questions, et gardez votre tableau : vous verrez les erreurs reculer, ou une nouvelle apparaître."
+    }
+  ],
+  "conseil": {
+    "titre": "Faites le test des cinq questions",
+    "texte": "Prévoyez une demi-heure, un tableau et le nom exact de votre entreprise :",
+    "etapes": [
+      "Ouvrez une nouvelle conversation dans ChatGPT, puis dans Gemini, et posez les cinq questions de l'article avec votre nom et votre ville.",
+      "Notez chaque réponse fausse, puis ouvrez les sources affichées pour trouver la page qui contient l'erreur.",
+      "Corrigez d'abord votre site et votre fiche Google, puis demandez la correction aux annuaires concernés.",
+      "Notez la date et refaites exactement le même test dans un mois."
+    ]
+  },
+  "mot": {
+    "terme": "Hallucination",
+    "definition": "Une réponse fausse qu'une IA présente comme vraie. Elle peut inventer un service, une date ou une adresse quand l'information lui manque."
+  },
+  "enbref": [
+    "Une IA peut se tromper sur votre entreprise, de mémoire ou parce qu'elle a lu une page dépassée.",
+    "Ouvrez les sources affichées sous la réponse : l'erreur vient souvent d'un annuaire ou d'une ancienne page.",
+    "Corrigez votre site et votre fiche Google, puis les annuaires, et refaites le test chaque mois."
+  ],
+  "annonce": {
+    "titre": "Que disent les IA de votre entreprise ?",
+    "texte": "Maliboo interroge ChatGPT, Gemini et Google sur votre activité, repère les erreurs et remonte jusqu'aux pages à corriger.",
+    "lien": "https://www.maliboo-referencement.fr/agence-geo-referencement-ia/",
+    "bouton": "Demander un diagnostic"
+  }
+}
