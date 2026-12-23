@@ -165,9 +165,9 @@ def logo(r, grand=False):
             f'<span aria-hidden="true"><u>Le</u><mark>Mag</mark>{sous}</span></a>')
 
 
-FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#7A2BC2"/><g transform="translate(35,29) scale(.5)">'
-           '<path d="M-22,24 L-46,50" stroke="#1E0F30" stroke-width="17" stroke-linecap="round"/><circle r="42" fill="#1E0F30"/><circle r="33" fill="#76E02F"/><circle r="23" fill="#fff"/>'
-           '<ellipse cx="-8" cy="-4" rx="3.6" ry="5.6" fill="#1E0F30"/><ellipse cx="8" cy="-4" rx="3.6" ry="5.6" fill="#1E0F30"/><path d="M-8,7 q8,8 16,0" stroke="#1E0F30" stroke-width="3.4" fill="none" stroke-linecap="round"/></g></svg>')
+# Icône pleine (sans coins arrondis ni transparence) : Google l'affiche dans un rond et elle doit le remplir
+ICONES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "icones")
+FAVICON = open(os.path.join(ICONES, "favicon.svg"), encoding="utf-8").read()
 
 
 def redaction():
@@ -263,12 +263,14 @@ def page(chemin, titre, desc, corps, r, ld=None, noindex=False, article=False, t
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     if not PROD and chemin == "":
         titre = "Magazine Maliboo"
-    tete = (f'<title>{e(titre)}</title><meta name="claude:viewport-fit-sides" content="cover"><meta name="description" content="{e(desc)}">'
+    tete = (f'<title>{e(titre)}</title>'
+            + ('' if PROD else '<meta name="claude:viewport-fit-sides" content="cover">')
+            + f'<meta name="description" content="{e(desc)}">'
             + ('<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{canon}">')
             + f'<meta property="og:type" content="{"article" if article else "website"}"><meta property="og:site_name" content="Le Mag Maliboo"><meta property="og:locale" content="fr_FR">'
             f'<meta property="og:title" content="{e(titre)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}">'
             f'<link rel="alternate" type="application/rss+xml" title="Le Mag Maliboo" href="{DOM}/flux.xml">' + POLICES
-            + (f'<link rel="icon" href="{r}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{r}assets/mag.css">' if PROD else f'<style>{CSS}</style>')
+            + (f'<link rel="icon" href="{r}favicon.ico" sizes="48x48"><link rel="icon" href="{r}favicon.svg" type="image/svg+xml"><link rel="icon" href="{r}favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="{r}apple-touch-icon.png"><link rel="stylesheet" href="{r}assets/mag.css">' if PROD else f'<style>{CSS}</style>')
             + (f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""))
     contenu = corps + (f'<script defer src="{r}assets/mag.js"></script>' if PROD else f"<script>{JS}</script>")
     if not PROD and chemin == "":
@@ -408,6 +410,9 @@ def construire():
     open(os.path.join(OUT, "assets", "mag.css"), "w", encoding="utf-8").write(CSS)
     open(os.path.join(OUT, "assets", "mag.js"), "w", encoding="utf-8").write(JS)
     open(os.path.join(OUT, "favicon.svg"), "w", encoding="utf-8").write(FAVICON)
+    for ico in ("favicon.ico", "favicon-192.png", "apple-touch-icon.png"):
+        with open(os.path.join(ICONES, ico), "rb") as src, open(os.path.join(OUT, ico), "wb") as dst:
+            dst.write(src.read())
     open(os.path.join(OUT, "CNAME"), "w").write(HOTE + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write(
