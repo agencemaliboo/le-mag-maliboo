@@ -380,7 +380,7 @@ def construire():
     tailles["/avis-maliboo/"] = page("avis-maliboo/", f"Avis Maliboo : {B.NOTE}/5 sur {B.NB_AVIS} avis Google, les clients de l'agence témoignent",
                                      f"Avis sur Maliboo, agence de référencement à Nice : {B.NOTE}/5 sur {B.NB_AVIS} avis Google. Les avis de ses clients publiés sans retouche, la garantie écrite au contrat et les réponses à vos questions.", "".join(c), r, ld)
     # ---------------- pages légales
-    ml = (f'<h1>Mentions légales</h1><h2>Éditeur</h2><p>Le site {DOM} est édité par la société <strong>Maliboo France</strong>, SARL au capital social de 40 000 €, immatriculée au RCS de Cannes sous le numéro B 523 492 163 (SIRET 523 492 163 00028, code APE 6201 Z, TVA intracommunautaire FR 38523492163). Marque Maliboo déposée à l\'INPI.</p>'
+    ml = (f'<h1>Mentions légales</h1><h2>Éditeur</h2><p>Le site {DOM} est édité par la société <strong>Maliboo France</strong>, SARL au capital social de 40 000 €, immatriculée au RCS de Nice sous le numéro B 523 492 163 (SIRET 523 492 163 00028, code APE 6201 Z, TVA intracommunautaire FR 38523492163). Marque Maliboo déposée à l\'INPI.</p>'
           f'<p>Siège : Somaf Arénice, 6<sup>e</sup> étage, 455 promenade des Anglais, 06200 Nice. Téléphone : {TEL}.</p><p>Directrice de la publication : Tamara Devos.</p>'
           '<h2>Hébergement</h2><p>Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>'
           '<h2>Contenu</h2><p>Les articles sont préparés par l\'équipe Maliboo. Ils donnent des conseils généraux et ne remplacent pas un audit de votre situation.</p>'
