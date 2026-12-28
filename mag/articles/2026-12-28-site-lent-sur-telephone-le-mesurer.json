@@ -1,0 +1,75 @@
+{
+  "slug": "site-lent-sur-telephone-le-mesurer",
+  "date": "2026-12-28",
+  "rubrique": "google",
+  "titre": "Votre site est-il trop lent sur téléphone ? Mesurez-le avec les outils gratuits de Google",
+  "titre_seo": "Site lent sur mobile : le mesurer avec PageSpeed Insights",
+  "description": "Votre site met du temps à s'afficher sur téléphone ? Mesurez sa vitesse avec PageSpeed Insights et la Search Console, comprenez les trois Signaux Web essentiels et corrigez d'abord les photos trop lourdes.",
+  "chapeau": "Sur un téléphone, quelques secondes d'attente suffisent pour qu'un client reparte vers le concurrent. Votre site vous semble rapide sur votre ordinateur, mais l'est-il pour celui qui vous cherche dans la rue, en 4G ? Google met à votre disposition deux outils gratuits pour le savoir. Voici comment les lire sans être technicien, et par quoi commencer.",
+  "corps": [
+    {"p": "Un boulanger de Chambéry a refait son site au printemps. Grandes photos de pains, vidéo d'accueil, carrousel de gâteaux : le résultat est superbe sur l'écran de son bureau. Un dimanche matin, il ouvre pourtant son site sur son téléphone, sur le parking du marché. La page reste blanche, puis les images arrivent une à une, puis le texte saute vers le bas au moment où il veut appuyer sur « Commander ». Il comprend alors ce que vivent une partie de ses clients."},
+    {"p": "Ce décalage est fréquent. Nous testons nos sites sur un ordinateur récent, branché à une bonne connexion. Nos clients, eux, les ouvrent souvent sur un téléphone moyen, avec un réseau qui faiblit. La bonne nouvelle, c'est que la vitesse se mesure. Et que les premières corrections sont souvent simples."},
+    {"h2": "Pourquoi la vitesse compte pour Google"},
+    {"p": "Google a défini trois mesures qu'il appelle les Signaux Web essentiels, ou « Core Web Vitals » en anglais. Elles décrivent l'expérience d'un visiteur réel : la page s'affiche-t-elle vite, réagit-elle quand on touche un bouton, reste-t-elle stable pendant le chargement ?"},
+    {"p": "Google l'écrit clairement dans sa documentation : ces signaux sont utilisés par ses systèmes de classement. Il recommande vivement de les avoir au vert pour réussir dans la recherche. Mais il ajoute deux précisions qu'il faut garder en tête. D'abord, Google cherche toujours à montrer le contenu le plus pertinent, même si la page est un peu lente. Ensuite, de bons résultats dans ses outils ne garantissent pas d'apparaître en haut des résultats."},
+    {"p": "Autrement dit, un site rapide mais vide ne passera pas devant un site utile. La vitesse ne remplace pas de bonnes pages de services, des titres clairs et des informations à jour. En revanche, à contenu comparable, elle fait partie de ce que Google cherche à récompenser. Et surtout, elle compte pour vos visiteurs : une page qui traîne, c'est un appel ou une réservation qui risque de ne pas arriver."},
+    {"h2": "Les trois mesures, expliquées simplement"},
+    {"p": "Les noms sont techniques, mais l'idée derrière chacun est très concrète. Voici les seuils que Google considère comme bons :"},
+    {"liste": [
+      "LCP, l'affichage du contenu principal : le plus grand élément visible, souvent une photo ou un titre, doit apparaître en 2,5 secondes au plus. Au-delà de 4 secondes, Google juge la page mauvaise.",
+      "INP, la réaction aux gestes : quand le visiteur touche un bouton ou ouvre un menu, la page doit réagir en 200 millisecondes au plus. Au-delà d'une demi-seconde, l'attente se sent nettement.",
+      "CLS, la stabilité de la page : le contenu ne doit presque pas bouger pendant le chargement. Google retient un score de 0,1 au plus. C'est ce qui évite au visiteur d'appuyer sur le mauvais bouton parce que le texte a sauté."
+    ]},
+    {"p": "Inutile de retenir ces chiffres par cœur. Les outils de Google les affichent avec un code couleur : vert quand tout va bien, orange quand une amélioration est nécessaire, rouge quand la mesure est mauvaise. Une page est jugée sur la plus faible des trois mesures. Il suffit donc d'une seule mesure dans le rouge pour que la page soit classée en difficulté."},
+    {"h2": "PageSpeed Insights : le test d'une page en une minute"},
+    {"p": "Le premier outil s'appelle PageSpeed Insights. Il est gratuit et ne demande aucun compte. Vous collez l'adresse d'une page, vous lancez l'analyse et, une minute plus tard, vous obtenez un rapport avec deux onglets : mobile et ordinateur. Commencez toujours par l'onglet mobile, car c'est là que vos clients vous trouvent le plus souvent."},
+    {"p": "Le rapport contient deux parties qu'il ne faut pas confondre. La première montre ce que vivent vos vrais visiteurs. Ces chiffres viennent des utilisateurs de Chrome qui ont accepté de partager ces données, sur les 28 derniers jours. C'est la mesure la plus proche de la réalité."},
+    {"p": "Cette première partie est parfois vide. Pour un site peu visité, Google n'a pas assez de visites pour établir des chiffres fiables sur une page donnée. Il affiche alors les données de l'ensemble du site, ou rien du tout. Ce n'est ni une erreur ni une sanction : c'est simplement le signe d'un trafic encore modeste."},
+    {"p": "La seconde partie est un test en laboratoire. Google simule le chargement de la page sur un téléphone de milieu de gamme, avec une connexion mobile. Il en tire une note de performance sur 100 : à partir de 90, c'est bon ; entre 50 et 89, des améliorations sont nécessaires ; en dessous de 50, la page est lente. Sous cette note, l'outil liste les points qui ralentissent la page, classés par effet estimé."},
+    {"p": "Ne vous affolez pas devant une note orange. Le test en laboratoire est volontairement exigeant, et la note peut varier d'un essai à l'autre. Ce qui compte, ce sont les tendances et les problèmes qui reviennent. Si vos vrais visiteurs sont dans le vert, vous êtes déjà sur la bonne voie."},
+    {"h2": "La Search Console : la vue d'ensemble de votre site"},
+    {"p": "PageSpeed Insights examine une page à la fois. Pour voir tout votre site, ouvrez la Search Console, l'outil gratuit de Google dont nous avons déjà parlé pour l'indexation. Dans le menu, le rapport « Signaux Web essentiels » regroupe vos pages en trois catégories, avec les mêmes couleurs : bonnes, à améliorer, mauvaises."},
+    {"p": "Ce rapport sépare lui aussi le mobile et l'ordinateur. Il range les pages qui se ressemblent dans un même groupe, par exemple toutes vos fiches produits. C'est pratique : un défaut qui touche un modèle de page se corrige une fois pour tout le groupe."},
+    {"p": "Comme pour PageSpeed Insights, il faut un minimum de visites. Un site récent ou très peu fréquenté affiche souvent « aucune donnée disponible ». Dans ce cas, contentez-vous de tester vos pages principales une par une avec PageSpeed Insights."},
+    {"p": "Une fois un problème corrigé, la Search Console propose de valider la correction. Elle observe alors vos pages pendant 28 jours avant de confirmer que tout est réglé. Cette attente est normale : Google a besoin de nouvelles visites réelles pour constater l'amélioration."},
+    {"h2": "Les causes les plus fréquentes sur un site de petite entreprise"},
+    {"p": "Sur les sites d'artisans, de commerçants et de cabinets, les mêmes causes reviennent souvent. Bonne nouvelle : plusieurs se corrigent sans toucher au code."},
+    {"liste": [
+      "Des photos trop lourdes : une photo prise au téléphone et mise en ligne telle quelle peut peser plusieurs mégaoctets. Réduite à la taille d'affichage et bien compressée, elle devient bien plus légère, sans perte visible.",
+      "Une vidéo ou un carrousel en haut de page : c'est précisément ce que le visiteur attend de voir en premier. Une belle photo fixe fait souvent aussi bien, et s'affiche bien plus vite.",
+      "Trop d'extensions : sur WordPress et les outils similaires, chaque module ajouté charge ses propres fichiers. Ceux que vous n'utilisez plus ralentissent quand même le site.",
+      "Des éléments qui arrivent en retard : bandeau de cookies, fenêtre de discussion, publicité, police de caractères. Quand ils se placent après coup, ils poussent le texte et font grimper le score de stabilité.",
+      "Un hébergement trop modeste : si le serveur met longtemps à répondre, aucune retouche ne compensera tout à fait cette lenteur."
+    ]},
+    {"p": "Commencez par les photos. C'est souvent le gain le plus visible, et c'est à votre portée. Avant de mettre une image en ligne, réduisez sa largeur à celle de l'affichage réel : rarement plus de 1600 pixels pour une grande image, beaucoup moins pour une vignette. Des outils gratuits de compression existent en ligne et dans la plupart des logiciels de retouche. Votre outil de site propose peut-être aussi une option pour le faire automatiquement."},
+    {"p": "Pour le reste, la vidéo d'accueil, les extensions ou l'hébergement, notez ce que dit le rapport et parlez-en à la personne qui gère votre site. Le rapport de PageSpeed Insights est un bon support de discussion : il montre précisément ce qui coince, page par page."},
+    {"h2": "Une vérification à refaire de temps en temps"},
+    {"p": "Un site n'est pas lent ou rapide une fois pour toutes. Une nouvelle galerie de photos, une extension ajoutée, une mise à jour du thème peuvent tout changer. Prenez l'habitude de tester vos pages principales après chaque modification importante, et au moins une fois par trimestre."},
+    {"p": "Et gardez le bon ordre des priorités. Un site clair, qui répond aux questions de vos clients et dit où vous trouver, reste la base. La vitesse vient ensuite le rendre agréable à consulter, surtout sur l'écran d'un téléphone, là où se joue souvent la décision d'appeler."}
+  ],
+  "conseil": {
+    "titre": "Testez votre page d'accueil sur mobile dès aujourd'hui",
+    "texte": "Il vous faut seulement l'adresse de votre site et cinq minutes :",
+    "etapes": [
+      "Ouvrez PageSpeed Insights (pagespeed.web.dev), collez l'adresse de votre page d'accueil et lancez l'analyse.",
+      "Restez sur l'onglet mobile. Regardez d'abord si vos vrais visiteurs sont dans le vert, puis la note de performance sur 100.",
+      "Lisez la liste des points à corriger. Si des images trop lourdes y figurent, réduisez et compressez ces photos, puis remettez-les en ligne.",
+      "Relancez le test, puis faites de même pour vos deux pages de services les plus importantes."
+    ]
+  },
+  "mot": {
+    "terme": "Signaux Web essentiels",
+    "definition": "Trois mesures définies par Google pour décrire l'expérience d'un visiteur : la vitesse d'affichage du contenu principal, la rapidité de réaction aux gestes et la stabilité de la page pendant le chargement. En anglais : Core Web Vitals."
+  },
+  "enbref": [
+    "Google utilise la vitesse et la stabilité des pages dans son classement, mais la pertinence du contenu passe avant.",
+    "PageSpeed Insights teste une page sur mobile en une minute ; la Search Console donne la vue d'ensemble du site.",
+    "Les photos trop lourdes sont la cause la plus fréquente de lenteur, et la plus simple à corriger."
+  ],
+  "annonce": {
+    "titre": "Un site rapide, aussi sur téléphone",
+    "texte": "Maliboo mesure la vitesse de vos pages, repère ce qui les ralentit et travaille vos contenus pour Google.",
+    "lien": "https://www.maliboo-referencement.fr/referencement-naturel-google/",
+    "bouton": "Voir l'offre"
+  }
+}
