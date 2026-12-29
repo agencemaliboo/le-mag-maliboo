@@ -100,7 +100,7 @@ def lien(ch, r):
     return r + ch + "index.html" + ancre
 
 
-AUDIT = AGENCE + "agence-seo-resultats-garantis/"
+AUDIT = AGENCE + "agence-seo-resultats-garantis/#contact"
 
 
 def barre(r, actif=None, k=None):
