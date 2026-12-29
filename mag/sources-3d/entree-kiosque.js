@@ -1,0 +1,2 @@
+const ok=(()=>{try{return !!document.createElement('canvas').getContext('webgl2');}catch(e){return false;}})();
+if(ok)import('./kiosque.js').catch(()=>document.body.classList.add('sans3d'));else document.body.classList.add('sans3d');

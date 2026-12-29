@@ -1,0 +1,1 @@
+var t=(()=>{try{return!!document.createElement("canvas").getContext("webgl2")}catch{return!1}})();t?import("./kiosque-JDUP7N77.js").catch(()=>document.body.classList.add("sans3d")):document.body.classList.add("sans3d");

@@ -5,7 +5,9 @@ Site statique du magazine de l'agence Maliboo, publié par GitHub Pages sur http
 ## Organisation
 
 - `mag/articles/*.json` : un fichier par article. C'est la seule chose à ajouter pour publier.
-- `mag/mag_b.py` : le générateur (avec `mag/build.py`, `mag/piste_b.py`, `mag/style.css`, `mag/mag.js`).
+- `mag/mag_b.py` : le générateur (avec `mag/build.py`, `mag/piste_b.py`), `mag/ui.css` et `mag/ui.js` : le design « kiosque » (décembre 2026).
+- `mag/js/` : les scènes 3D déjà construites (sources dans `mag/sources-3d/`) ; `mag/objets/` : les objets 3D photographiés et leurs couleurs. Ne rien y toucher pour publier un article.
+- Chaque article reçoit tout seul un objet et une couleur, d'après les mots de son adresse puis sa rubrique, sans répéter ceux des 5 derniers numéros. Pour les imposer : champ `"objet"` (nom d'un fichier de `mag/objets/`, sans `.webp`) dans le JSON.
 - `docs/` : le site construit. Ne jamais le modifier à la main, il est entièrement réécrit à chaque construction.
 
 Construire le site : `cd mag && python3 mag_b.py prod` (réécrit `docs/`). Aperçu local : `python3 mag_b.py` (écrit `mag/apercu-b/`, ignoré par git).
@@ -30,7 +32,7 @@ Construire le site : `cd mag && python3 mag_b.py prod` (réécrit `docs/`). Aper
 - Uniquement des photos sous licence libre (CC0, domaine public, CC BY, CC BY-SA, Unsplash, Pexels), trouvées par exemple avec l'API Openverse (`https://api.openverse.org/v1/images/?q=...&license=cc0,pdm,by,by-sa`). Noter l'auteur, la licence et la page source.
 - Aucun visage reconnaissable, aucune marque ou enseigne lisible, rien de daté (Covid, etc.). Photo regardée avant publication.
 - Fichier : `mag/photos/<slug>/<nom>.jpg`, 960 à 1200 px de large, moins de 250 Ko. Le générateur le copie à côté de la page de l'article.
-- La photo sert de couverture : elle remplace le dessin en haut de l'article, dans le cadre blanc sur fond violet, avec légende et crédit dans le cadre. Laurent ne veut pas de photo nue posée entre deux paragraphes : ne pas mettre de bloc photo dans `corps`.
+- La photo s'affiche dans un cadre blanc légèrement incliné, sous le chapeau de l'article, avec légende et crédit dans le cadre ; la couverture garde son objet 3D. Laurent ne veut pas de photo nue posée entre deux paragraphes : ne pas mettre de bloc photo dans `corps`.
 - Champ à placer au premier niveau de l'article (à côté de `chapeau`) : `"photo": {"photo": "nom.jpg", "alt": "description précise", "legende": "une phrase", "credit": "Auteur, Banque", "source": "url de la page source", "licence": "CC BY-SA 4.0", "licence_url": "url de la licence"}`. `licence` et `licence_url` peuvent être omis pour une photo sans licence à citer (Unsplash, Pexels, CC0).
 - Format paysage de préférence (4:3 ou 3:2).
 - Crédits en texte simple, jamais de lien externe (choix de Laurent). Le générateur affiche l'adresse de la licence en clair, ce que demandent les licences CC BY et CC BY-SA. Préférer les photos CC0 ou domaine public quand c'est possible.
@@ -38,6 +40,7 @@ Construire le site : `cd mag && python3 mag_b.py prod` (réécrit `docs/`). Aper
 ## Règles de rédaction
 
 - Français, vouvoiement, phrases courtes, ton concret. Au moins 1000 mots pour le texte principal (chapeau et corps), jamais moins (demande de Laurent, décembre 2026). Guillemets français « », espaces avant : ; ? ! (le générateur pose les espaces insécables).
+- Titre : une accroche courte puis un complément, séparés par « ? » ou « : » (l'accroche s'affiche en très gros sur la couverture, idéalement moins de 45 caractères).
 - Chaque article contient un conseil applicable tout de suite.
 - Aucun nom de client de Maliboo sans l'accord de Laurent. Aucune promesse chiffrée de résultat. Jamais de garantie sur les réponses des IA.
 - Toujours un lien vers maliboo-referencement.fr dans le bloc `annonce`.

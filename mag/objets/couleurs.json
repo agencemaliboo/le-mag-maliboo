@@ -1,0 +1,110 @@
+{
+ "chrono": [
+  "#76E02F",
+  "#1E0F30",
+  "#fff",
+  "#5A1C98"
+ ],
+ "bulle": [
+  "#FF5A3C",
+  "#fff",
+  "#FFD23F",
+  "#1E0F30"
+ ],
+ "telephone": [
+  "#FFB7D5",
+  "#1E0F30",
+  "#E5243B",
+  "#fff"
+ ],
+ "loupe": [
+  "#4A14A0",
+  "#fff",
+  "#76E02F",
+  "#fff"
+ ],
+ "robot": [
+  "#FFD23F",
+  "#1E0F30",
+  "#7A2BC2",
+  "#fff"
+ ],
+ "epingle": [
+  "#8FD8FF",
+  "#14265C",
+  "#E5243B",
+  "#fff"
+ ],
+ "crayon": [
+  "#1E8E6E",
+  "#FFF3D6",
+  "#FFC21F",
+  "#fff"
+ ],
+ "etoile": [
+  "#1B2A8A",
+  "#fff",
+  "#FFC21F",
+  "#fff"
+ ],
+ "etoiles": [
+  "#1B2A8A",
+  "#FFE9C2",
+  "#FFC21F",
+  "#fff"
+ ],
+ "cassee": [
+  "#2B1440",
+  "#FFB7D5",
+  "#FFC21F",
+  "#fff"
+ ],
+ "interdit": [
+  "#FFF0DC",
+  "#1E0F30",
+  "#E5243B",
+  "#fff"
+ ],
+ "reveil": [
+  "#0F5E4B",
+  "#FFE9C2",
+  "#FF5A3C",
+  "#fff"
+ ],
+ "etiquette": [
+  "#FF9A3C",
+  "#1E0F30",
+  "#7A2BC2",
+  "#fff"
+ ],
+ "megaphone": [
+  "#B79BFF",
+  "#1E0F30",
+  "#FF5A3C",
+  "#fff"
+ ],
+ "drapeau": [
+  "#2F6BFF",
+  "#fff",
+  "#FFC21F",
+  "#fff"
+ ],
+ "fenetre": [
+  "#0F1F3D",
+  "#FFD9A8",
+  "#FFC21F",
+  "#fff"
+ ],
+ "question": [
+  "#CDEFE3",
+  "#1E0F30",
+  "#FF5A3C",
+  "#fff"
+ ],
+ "tasse": [
+  "#C8623B",
+  "#FFF0DC",
+  "#76E02F",
+  "#fff"
+ ]
+}
