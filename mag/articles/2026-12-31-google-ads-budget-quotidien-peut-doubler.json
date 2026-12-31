@@ -1,0 +1,135 @@
+{
+  "slug": "google-ads-budget-quotidien-peut-doubler",
+  "date": "2026-12-31",
+  "rubrique": "pub",
+  "titre": "Google Ads : pourquoi votre budget du jour peut doubler",
+  "titre_seo": "Budget quotidien Google Ads : pourquoi il peut doubler",
+  "description": "Vous avez fixé un budget par jour dans Google Ads et certains jours coûtent presque le double ? C'est la règle. Comment Google dépense votre budget, ce que vous paierez à la fin du mois et comment garder la main.",
+  "chapeau": "Vous avez réglé votre campagne Google Ads sur 15 € par jour. Un mardi, le compteur affiche 28 €. Vous pensez à une erreur, ou à un abus. En réalité, Google applique une règle écrite noir sur blanc. Une fois qu'on la connaît, on sait exactement ce que l'on paiera à la fin du mois, et on pilote son budget sans mauvaise surprise.",
+  "corps": [
+    {
+      "p": "Prenons un menuisier installé à Besançon. Il fait de la publicité sur Google pour ses fenêtres et ses portes d'entrée. Il a choisi un budget de 15 € par jour, un montant qu'il juge raisonnable. Le lundi, sa campagne dépense 9 €. Le mardi, 28 €. Le mercredi, 12 €. Il se demande si son budget sert encore à quelque chose."
+    },
+    {
+      "p": "La réponse tient en un mot, que beaucoup ne remarquent pas dans les paramètres : « moyen ». Google Ads ne vous demande pas un budget quotidien, mais un budget quotidien moyen. Ce n'est pas un plafond fixe pour chaque journée. C'est une moyenne que Google respecte sur le mois."
+    },
+    {
+      "h2": "Un budget « moyen », pas un plafond par jour"
+    },
+    {
+      "p": "Le nombre de personnes qui cherchent un menuisier, un plombier ou un avocat change d'un jour à l'autre. Après un coup de vent, les recherches de couvreurs peuvent grimper. Un vendredi de pont, elles peuvent retomber. Google veut profiter des jours où vos clients sont nombreux à chercher, et dépenser moins les jours calmes."
+    },
+    {
+      "p": "Il répartit donc votre budget de façon souple. Certains jours, il dépense moins que votre budget. D'autres jours, il dépense davantage. À la fin du mois, la moyenne correspond au montant que vous avez choisi. C'est le principe. Il reste à savoir jusqu'où ces écarts peuvent aller."
+    },
+    {
+      "h2": "La limite du jour : deux fois votre budget"
+    },
+    {
+      "p": "Pour la plupart des campagnes, Google fixe une limite de dépense quotidienne égale à deux fois votre budget quotidien moyen. Avec un budget de 15 € par jour, une campagne peut donc dépenser jusqu'à 30 € un jour donné, jamais plus. Les 28 € du menuisier restent dans la règle."
+    },
+    {
+      "p": "Un détail compte si vous modifiez votre budget dans la journée. La limite du jour se calcule sur le budget le plus élevé que vous avez choisi ce jour-là. Si vous passez de 15 € à 40 € le matin, puis revenez à 15 € l'après-midi, la limite de ce jour reste calculée sur 40 €. Mieux vaut donc éviter les essais à répétition dans la même journée."
+    },
+    {
+      "h2": "La limite du mois : 30,4 fois votre budget"
+    },
+    {
+      "p": "La seconde limite est celle qui compte le plus pour votre trésorerie. Sur un mois, vous ne payez jamais plus que votre budget quotidien moyen multiplié par 30,4. Ce chiffre correspond au nombre moyen de jours dans un mois : 365 jours divisés par 12."
+    },
+    {
+      "p": "Pour le menuisier, le calcul est simple : 15 € × 30,4 = 456 €. Quels que soient les écarts d'un jour à l'autre, sa facture mensuelle pour cette campagne ne dépassera pas ce montant. Si la campagne démarre en cours de mois, Google ne compte que les jours où elle a été diffusée."
+    },
+    {
+      "p": "C'est la bonne façon de raisonner. Plutôt que de surveiller chaque journée, demandez-vous combien vous voulez consacrer à la publicité sur le mois. Divisez ce montant par 30,4 : vous obtenez le budget quotidien moyen à saisir. Pour 300 € par mois, cela donne un peu moins de 10 € par jour."
+    },
+    {
+      "h2": "Et si Google dépasse quand même ?"
+    },
+    {
+      "p": "Il arrive, rarement, que la campagne enregistre plus de clics que la limite ne le permet. Le système est conçu pour couper la diffusion à temps, mais il ne réagit pas toujours dans la seconde. Dans ce cas, Google distingue deux montants : le coût de diffusion, qui correspond à tous les clics enregistrés, et le coût facturé, celui que vous payez réellement."
+    },
+    {
+      "p": "La règle est claire : le coût facturé ne dépasse jamais les limites du jour et du mois. Si votre campagne a enregistré 23 € de clics un jour où la limite était de 20 €, vous payez 20 €. Google prend en charge la différence. Vous pouvez le vérifier dans l'éditeur de rapports de votre compte, avec le modèle « Coût facturé » de la rubrique Facturation."
+    },
+    {
+      "h2": "Quand vous changez de budget en cours de mois"
+    },
+    {
+      "p": "Vous pouvez modifier votre budget à tout moment. Le changement s'applique tout de suite à la diffusion. Pour la limite du mois, Google fait un calcul précis : ce qui a déjà été dépensé, plus votre nouveau budget multiplié par le nombre de jours qui restent dans le mois."
+    },
+    {
+      "p": "Imaginons une fleuriste à Nantes. Elle dépense environ 10 € par jour en début de mois, puis passe à 25 € par jour à l'approche d'une fête où les commandes affluent. Ses dépenses des jours suivants seront calculées sur 25 € par jour, multipliés par les jours restants. Elle peut donc renforcer sa présence au bon moment, sans que le reste du mois soit faussé."
+    },
+    {
+      "h2": "Le piège du calendrier de diffusion"
+    },
+    {
+      "p": "Beaucoup d'artisans choisissent de ne diffuser leurs annonces que du lundi au vendredi, aux heures où ils peuvent répondre. C'est un bon réflexe. Mais il faut connaître une règle que peu de gens remarquent."
+    },
+    {
+      "p": "Avec un calendrier de diffusion, la limite du mois reste fixée à 30,4 fois votre budget quotidien moyen. Google cherche à dépenser cette somme complète, quel que soit le nombre de jours où vos annonces sont programmées. Concrètement, si vos annonces ne tournent que cinq jours sur sept, le budget du mois se concentre sur ces cinq jours. Vos journées actives coûtent donc plus que le montant affiché, dans la limite de deux fois votre budget par jour."
+    },
+    {
+      "p": "Ce n'est pas un problème en soi : votre facture mensuelle reste celle que vous avez prévue. Il faut simplement ne pas s'étonner de voir des journées plus chères, et fixer votre budget en pensant au total du mois, pas au montant d'un jour."
+    },
+    {
+      "h2": "« Limitée par le budget » : faut-il s'inquiéter ?"
+    },
+    {
+      "p": "Dans la colonne « État » de vos campagnes, vous verrez peut-être la mention « Limitée par le budget ». Elle signifie que votre budget ne suffit pas à couvrir tout le trafic disponible pour vos mots clés et votre zone. Google diffuse alors vos annonces moins souvent, pour éviter que votre budget s'épuise trop vite."
+    },
+    {
+      "p": "Ce n'est pas forcément mauvais signe. Une campagne limitée par son budget peut très bien vous apporter des appels et des demandes de devis. Google propose souvent un budget recommandé à côté de cet état. Avant de l'accepter, posez-vous deux questions : vos mots clés sont-ils bien ciblés, et votre zone géographique correspond-elle vraiment à votre secteur d'intervention ? Resserrer ses réglages permet parfois de mieux utiliser le même budget, plutôt que de l'augmenter."
+    },
+    {
+      "h2": "Une campagne à dates fixes : le budget total"
+    },
+    {
+      "p": "Pour une opération courte, comme des portes ouvertes, une promotion de printemps ou un salon, Google Ads propose aussi un budget total de campagne. Depuis janvier 2026, cette option est ouverte aux campagnes sur le Réseau de Recherche, Performance Max et Shopping. Vous indiquez une somme et des dates de début et de fin, sur au moins trois jours. Google cherche à dépenser cette somme d'ici la date de fin, sans jamais la dépasser."
+    },
+    {
+      "p": "Deux précautions. Ce choix se fait à la création de la campagne et ne peut plus être changé ensuite. Et pour une publicité qui tourne toute l'année, le budget quotidien moyen reste le plus simple à suivre."
+    },
+    {
+      "h2": "Les erreurs que l'on voit souvent"
+    },
+    {
+      "liste": [
+        "saisir son budget mensuel dans la case du budget quotidien, et découvrir une facture trente fois plus élevée que prévu ;",
+        "baisser son budget en urgence après une journée chère, alors que le mois reste dans la limite prévue ;",
+        "modifier son budget plusieurs fois dans la même journée, ce qui relève la limite de ce jour ;",
+        "oublier qu'un calendrier de diffusion concentre le budget du mois sur moins de jours ;",
+        "accepter chaque budget recommandé sans vérifier d'abord ses mots clés et sa zone."
+      ]
+    },
+    {
+      "p": "Un budget Google Ads se pilote au mois, pas à la journée. Une fois cette règle comprise, les écarts quotidiens deviennent normaux, et vous pouvez vous concentrer sur l'essentiel : savoir si vos annonces font sonner votre téléphone."
+    }
+  ],
+  "conseil": {
+    "titre": "Calculez votre vrai budget mensuel dès aujourd'hui",
+    "texte": "Dix minutes dans votre compte Google Ads suffisent :",
+    "etapes": [
+      "Notez le budget quotidien moyen de chacune de vos campagnes actives.",
+      "Multipliez chaque montant par 30,4 : vous obtenez le maximum que chaque campagne peut vous coûter sur un mois.",
+      "Additionnez ces montants et comparez le total à ce que vous voulez vraiment dépenser chaque mois.",
+      "Si le total dépasse votre enveloppe, divisez l'enveloppe par 30,4 et corrigez vos budgets en une seule fois."
+    ]
+  },
+  "mot": {
+    "terme": "Budget quotidien moyen",
+    "definition": "Le montant que vous souhaitez dépenser en moyenne chaque jour pour une campagne Google Ads. Un jour donné, la dépense peut aller jusqu'au double, mais sur le mois elle ne dépasse pas ce montant multiplié par 30,4."
+  },
+  "enbref": [
+    "Google Ads peut dépenser jusqu'à deux fois votre budget quotidien moyen un jour donné, pour la plupart des campagnes.",
+    "Sur un mois, vous ne payez jamais plus que votre budget quotidien moyen multiplié par 30,4.",
+    "Raisonnez au mois : divisez votre enveloppe mensuelle par 30,4 pour obtenir le budget à saisir."
+  ],
+  "annonce": {
+    "titre": "Un budget Google Ads qui travaille pour vous",
+    "texte": "Maliboo crée et pilote vos campagnes Google Ads : budget, mots clés, zone, annonces et suivi des appels et des demandes de devis.",
+    "lien": "https://www.maliboo-referencement.fr/referencement-payant-google-ads/",
+    "bouton": "Voir l'offre"
+  }
+}
